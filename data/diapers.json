@@ -1,0 +1,287 @@
+{
+ "checked": "2026-11-30",
+ "stores": [
+  {
+   "id": "coupang",
+   "name": "쿠팡",
+   "note": "검색 결과에 표시된 판매가(로켓배송 상품). 와우 쿠폰·카드 할인은 반영하지 않음"
+  },
+  {
+   "id": "naver",
+   "name": "네이버",
+   "note": ""
+  },
+  {
+   "id": "costco",
+   "name": "코스트코",
+   "note": "온라인몰 판매금액(배송비 포함), 회원제"
+  }
+ ],
+ "models": [
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 밴드 1단계",
+   "type": "밴드",
+   "stage": 1,
+   "kg": [
+    3,
+    4.5
+   ],
+   "offers": {
+    "costco": {
+     "price": 59900,
+     "count": 204,
+     "pack": "68매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-1st-stage/p/690301",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 밴드 2단계",
+   "type": "밴드",
+   "stage": 2,
+   "kg": [
+    4,
+    8
+   ],
+   "offers": {
+    "costco": {
+     "price": 59900,
+     "count": 174,
+     "pack": "58매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-2nd-Stage-58x3/p/690302",
+     "checked": "2026-11-29"
+    },
+    "coupang": {
+     "price": 58150,
+     "count": 174,
+     "pack": "174매(3팩)",
+     "url": "https://www.coupang.com/vp/products/9792522251",
+     "checked": "2026-11-30"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 밴드 3단계",
+   "type": "밴드",
+   "stage": 3,
+   "kg": [
+    6,
+    10
+   ],
+   "offers": {
+    "costco": {
+     "price": 59900,
+     "count": 144,
+     "pack": "48매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-3rd-Stage-48x3/p/690303",
+     "checked": "2026-11-29"
+    },
+    "coupang": {
+     "price": 59070,
+     "count": 144,
+     "pack": "144매",
+     "url": "https://www.coupang.com/vp/products/8027099059",
+     "checked": "2026-11-30"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 밴드 4단계",
+   "type": "밴드",
+   "stage": 4,
+   "kg": [
+    8,
+    13
+   ],
+   "offers": {
+    "costco": {
+     "price": 59900,
+     "count": 120,
+     "pack": "40매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-4th-Stage-40x3/p/690304",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 밴드 5단계",
+   "type": "밴드",
+   "stage": 5,
+   "kg": [
+    10,
+    16
+   ],
+   "offers": {
+    "costco": {
+     "price": 59900,
+     "count": 102,
+     "pack": "34매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-5th-Stage-34x3/p/690305",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 팬티 3단계",
+   "type": "팬티",
+   "stage": 3,
+   "kg": [
+    6,
+    10
+   ],
+   "offers": {
+    "costco": {
+     "price": 64900,
+     "count": 128,
+     "pack": "64매×2",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-3rd-Stage/p/690503",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 팬티 4단계",
+   "type": "팬티",
+   "stage": 4,
+   "kg": null,
+   "offers": {
+    "costco": {
+     "price": 64900,
+     "count": 108,
+     "pack": "54매×2",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-4th-Stage/p/690504",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 팬티 5단계",
+   "type": "팬티",
+   "stage": 5,
+   "kg": null,
+   "offers": {
+    "costco": {
+     "price": 64900,
+     "count": 88,
+     "pack": "44매×2",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-5th-Stage/p/690505",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 밤부 팬티 6단계",
+   "type": "팬티",
+   "stage": 6,
+   "kg": null,
+   "offers": {
+    "costco": {
+     "price": 64900,
+     "count": 76,
+     "pack": "38매×2",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-6th-Stage/p/690506",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 팬티 4단계",
+   "type": "팬티",
+   "stage": 4,
+   "kg": [
+    8,
+    13
+   ],
+   "offers": {
+    "costco": {
+     "price": 49990,
+     "count": 80,
+     "pack": "80매",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Panty-Type-4th-Stage-80ct/p/699904",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 팬티 5단계",
+   "type": "팬티",
+   "stage": 5,
+   "kg": [
+    10,
+    16
+   ],
+   "offers": {
+    "costco": {
+     "price": 49990,
+     "count": 66,
+     "pack": "66매",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Panty-Type-5th-Stage-66ct/p/699905",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "하기스",
+   "name": "네이처메이드 팬티 6단계",
+   "type": "팬티",
+   "stage": 6,
+   "kg": [
+    12,
+    19
+   ],
+   "offers": {
+    "costco": {
+     "price": 49990,
+     "count": 54,
+     "pack": "54매",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Panty-Type-6th-Stage-54ct/p/699906",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "마미포코",
+   "name": "슈퍼컴포트 팬티 대형",
+   "type": "팬티",
+   "stage": 4,
+   "kg": null,
+   "offers": {
+    "costco": {
+     "price": 39990,
+     "count": 132,
+     "pack": "44매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Mamypoko-Super-Comfort-Pants-S4-44P-x-3/p/691345",
+     "checked": "2026-11-29"
+    }
+   }
+  },
+  {
+   "brand": "마미포코",
+   "name": "슈퍼컴포트 팬티 특대형",
+   "type": "팬티",
+   "stage": 5,
+   "kg": null,
+   "offers": {
+    "costco": {
+     "price": 39990,
+     "count": 108,
+     "pack": "36매×3",
+     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Mamypoko-Super-Comfort-Pants-S5-36P-x-3/p/691346",
+     "checked": "2026-11-29"
+    }
+   }
+  }
+ ]
+}

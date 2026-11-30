@@ -1,0 +1,20 @@
+{
+  "name": "육아노트",
+  "tagline": "육아에 드는 돈·물건·시간을 계산하고 고르는 도구",
+  "domain": "https://baby.saenghwal-note.com",
+  "email": "byj2081316@gmail.com",
+  "operator": "9개월 쌍둥이를 키우는 아빠",
+  "updated": "2026-11-29",
+  "sister": [{"name": "생활노트", "url": "https://saenghwal-note.com"}, {"name": "하우머치노트", "url": "https://howmuchnote.com"}],
+  "AD": "",
+  "HEAD_EXTRA": "",
+  "aff": false,
+  "menus": [
+    {"id": "diaper", "name": "기저귀·분유 단가", "emoji": "🧷", "open": true, "desc": "장당·100g당 가격을 계산하고, 몸무게에 맞는 단계와 한 달 비용을 봅니다.", "cycle": "주 1회 가격 갱신"},
+    {"id": "gear", "name": "육아용품 사용 기간", "emoji": "🪑", "open": true, "desc": "바운서·아기띠·카시트를 언제부터 언제까지 쓰는지, 대여와 구매 중 무엇이 나은지 봅니다.", "cycle": "주 1회 품목 추가"},
+    {"id": "toys", "name": "월령별 장난감", "emoji": "🧸", "open": true, "desc": "아이 개월 수를 넣으면 제조사 권장 월령에 맞는 장난감만 보여줍니다.", "cycle": "주 1회 갱신"},
+    {"id": "subsidy", "name": "지원금 계산기", "emoji": "💰", "open": false, "desc": "시군구, 출생순위, 다태아 조건으로 받을 수 있는 금액을 합산합니다.", "cycle": "월 1회, 연초 전체 점검", "source": "정부·지자체 공고"},
+    {"id": "leave", "name": "육아휴직 급여", "emoji": "📅", "open": false, "desc": "부부가 나눠 쓸 때 기간별 실수령액을 계산합니다.", "cycle": "제도가 바뀔 때", "source": "고용노동부·고용보험 고시"},
+    {"id": "routine", "name": "월령별 하루 일과표", "emoji": "⏰", "open": false, "desc": "기상 시간을 넣으면 수유·이유식·낮잠 시간표를 만듭니다. 쌍둥이 동시·교차 버전 포함.", "cycle": "거의 고정", "source": "보건당국·소아과 학회 자료"}
+  ]
+}
