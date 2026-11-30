@@ -1,15 +1,79 @@
 {
-  "checked": "2026-11-29",
-  "signal": "Mattel 공식 스토어의 피셔프라이스 인기 상품 목록",
-  "signal_url": "https://shop.mattel.com/collections/fisher-price-best-sellers",
-  "items": [
-    {"name": "수달 인형 (Soothe 'n Snuggle Otter)", "play": "재우기·안정", "from": 0, "to": null, "age": "0개월부터", "url": "https://shop.mattel.com/products/fisher-price-soothe-n-snuggle-otter-fxc66"},
-    {"name": "디럭스 피아노 아기체육관", "play": "누워서·엎드려서", "from": 0, "to": 36, "age": "0~36개월", "url": "https://shop.mattel.com/en-ca/products/fisher-price-deluxe-kick-play-piano-gym-fgg45-en-ca"},
-    {"name": "놀이 열쇠 (Laugh & Learn Play & Go Keys)", "play": "쥐고 누르기", "from": 6, "to": 36, "age": "6~36개월", "url": "https://shop.mattel.com/products/laugh-learn-play-go-keys-gjw18"},
-    {"name": "리모컨 장난감 (Stream & Learn Remote)", "play": "쥐고 누르기", "from": 6, "to": 36, "age": "6~36개월", "url": "https://shop.mattel.com/products/laugh-learn-stream-learn-remote-baby-toyfisher-price-hft69"},
-    {"name": "걸음마 보조기 (2-Sided Steady Speed Walker)", "play": "잡고 서기·걸음마", "from": 6, "to": 36, "age": "6~36개월", "url": "https://shop.mattel.com/products/fisher-price-2-sided-steady-speed-walker-hft72"},
-    {"name": "큰 링 쌓기 (Giant Rock-A-Stack)", "play": "쌓기·끼우기", "from": 12, "to": null, "age": "12개월부터", "url": "https://shop.mattel.com/products/fisher-price-giant-rock-a-stack-gjw15"},
-    {"name": "리틀피플 스쿨버스", "play": "역할놀이", "from": 12, "to": 60, "age": "1~5세", "url": "https://shop.mattel.com/products/little-people-big-yellow-school-bus-glt75"},
-    {"name": "리틀피플 ABC 동물 기차", "play": "역할놀이", "from": 12, "to": 60, "age": "1~5세", "url": "https://shop.mattel.com/products/little-people-big-abc-animal-train-hcl79"}
-  ]
+ "checked": "2026-11-29",
+ "signal": "Mattel 공식 스토어의 피셔프라이스 인기 상품 목록",
+ "signal_url": "https://shop.mattel.com/collections/fisher-price-best-sellers",
+ "items": [
+  {
+   "name": "수달 인형 (Soothe 'n Snuggle Otter)",
+   "play": "재우기·안정",
+   "from": 0,
+   "to": null,
+   "age": "0개월부터",
+   "url": "https://shop.mattel.com/products/fisher-price-soothe-n-snuggle-otter-fxc66",
+   "img": "plush"
+  },
+  {
+   "name": "디럭스 피아노 아기체육관",
+   "play": "누워서·엎드려서",
+   "from": 0,
+   "to": 36,
+   "age": "0~36개월",
+   "url": "https://shop.mattel.com/en-ca/products/fisher-price-deluxe-kick-play-piano-gym-fgg45-en-ca",
+   "img": "gym"
+  },
+  {
+   "name": "놀이 열쇠 (Laugh & Learn Play & Go Keys)",
+   "play": "쥐고 누르기",
+   "from": 6,
+   "to": 36,
+   "age": "6~36개월",
+   "url": "https://shop.mattel.com/products/laugh-learn-play-go-keys-gjw18",
+   "img": "keys"
+  },
+  {
+   "name": "리모컨 장난감 (Stream & Learn Remote)",
+   "play": "쥐고 누르기",
+   "from": 6,
+   "to": 36,
+   "age": "6~36개월",
+   "url": "https://shop.mattel.com/products/laugh-learn-stream-learn-remote-baby-toyfisher-price-hft69",
+   "img": "remote"
+  },
+  {
+   "name": "걸음마 보조기 (2-Sided Steady Speed Walker)",
+   "play": "잡고 서기·걸음마",
+   "from": 6,
+   "to": 36,
+   "age": "6~36개월",
+   "url": "https://shop.mattel.com/products/fisher-price-2-sided-steady-speed-walker-hft72",
+   "img": "walker"
+  },
+  {
+   "name": "큰 링 쌓기 (Giant Rock-A-Stack)",
+   "play": "쌓기·끼우기",
+   "from": 12,
+   "to": null,
+   "age": "12개월부터",
+   "url": "https://shop.mattel.com/products/fisher-price-giant-rock-a-stack-gjw15",
+   "img": "rings"
+  },
+  {
+   "name": "리틀피플 스쿨버스",
+   "play": "역할놀이",
+   "from": 12,
+   "to": 60,
+   "age": "1~5세",
+   "url": "https://shop.mattel.com/products/little-people-big-yellow-school-bus-glt75",
+   "img": "bus"
+  },
+  {
+   "name": "리틀피플 ABC 동물 기차",
+   "play": "역할놀이",
+   "from": 12,
+   "to": 60,
+   "age": "1~5세",
+   "url": "https://shop.mattel.com/products/little-people-big-abc-animal-train-hcl79",
+   "img": "train"
+  }
+ ]
 }

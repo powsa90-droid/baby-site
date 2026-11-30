@@ -1,45 +1,169 @@
 {
-  "checked": "2026-11-29",
-  "items": [
-    {"id": "bouncer", "cat": "바운서", "name": "베이비뵨 바운서 밸런스 소프트", "from": 0, "to": 24,
-     "range": "3.5kg·53cm부터 13kg까지",
-     "lines": ["바운서로는 9kg이 되거나 아기가 혼자 똑바로 앉으려 할 때까지", "그 뒤에는 시트를 뒤집어 의자로 13kg까지"],
-     "caution": "같은 페이지 안에서 사용 연령이 사양에는 0~3세, 자주 묻는 질문에는 신생아~2세로 다르게 적혀 있어 짧은 쪽(2세)으로 표시했습니다. 몸무게 기준을 먼저 보세요.",
-     "src": [["베이비뵨 제품 페이지", "https://bb-prod-ko-kr.netlify.app/products/baby-bouncers/bouncer-balance-soft/light-pink-grey-cotton-jersey-light-grey"]]},
-    {"id": "jumperoo", "cat": "점퍼루", "name": "피셔프라이스 점퍼루", "from": null, "to": null,
-     "range": "최대 11.3kg",
-     "lines": ["혼자 목을 가눌 수 있게 된 뒤부터", "걷거나 기어 나올 수 있게 되면 사용 중지"],
-     "caution": "제조사가 개월 수가 아니라 발달 조건으로 기준을 정한 제품입니다. 아이마다 시기가 달라 개월 수 필터에는 넣지 않았습니다.",
-     "src": [["Mattel 공식 스토어", "https://shop.mattel.com/products/fisher-price-palm-paradise-jumperoo-hnr22"]]},
-    {"id": "situp", "cat": "앉기 의자", "name": "피셔프라이스 싯미업 의자", "from": null, "to": null,
-     "range": "최대 11.3kg",
-     "lines": ["혼자 목을 가눌 수 있게 된 뒤부터", "기어 나오거나 걸을 수 있게 되면 사용 중지"],
-     "caution": "발달 조건으로 기준을 정한 제품이라 개월 수 필터에는 넣지 않았습니다.",
-     "src": [["Mattel 공식 스토어", "https://shop.mattel.com/products/fisher-price-kick-play-deluxe-sit-me-up-seat-hjc34"]]},
-    {"id": "carrier", "cat": "아기띠", "name": "에르고베이비 옴니 디럭스", "from": 0, "to": 36,
-     "range": "3.2kg·50.8cm부터 20.4kg까지",
-     "lines": ["신생아 패드 없이 신생아부터", "제조사 안내로는 보통 3~4세 무렵까지"],
-     "caution": "앞보기·힙·등 업기는 방향마다 최소 몸무게가 따로 있습니다. 제품 설명서의 방향별 기준을 확인하세요.",
-     "src": [["에르고베이비 고객센터", "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier"]]},
-    {"id": "highchair", "cat": "하이체어", "name": "스토케 트립트랩", "from": 0, "to": 120,
-     "range": "신생아부터, 최대 사용 체중 136kg",
-     "lines": ["0~6개월(최대 9kg): 뉴본세트와 함께", "6~36개월: 베이비세트와 함께", "36개월 이후: 의자만 단독으로"],
-     "caution": "시기마다 필요한 별매품이 다릅니다. 본체 값만 보지 말고 세트 값을 합쳐 비교하세요.",
-     "src": [["29CM 상품 고시 정보", "https://www.29cm.co.kr/products/3893932"], ["스토케 공식 사이트", "https://www.stokke.com/KOR/ko-kr/category/%ED%95%98%EC%9D%B4%EC%B2%B4%EC%96%B4"]]},
-    {"id": "infantseat", "cat": "카시트", "name": "바구니 카시트 (i-Size 인펀트, 예: 그라코 스너그라이드)", "from": 0, "to": 15,
-     "range": "키 40~87cm, 뒤보기 전용",
-     "lines": ["신생아부터 약 15개월까지", "키 87cm가 되면 다음 단계로"],
-     "caution": "i-Size 카시트는 개월 수가 아니라 키로 교체 시기를 정합니다.",
-     "src": [["Graco 공식 사이트", "https://gracobaby.eu/en/snugride-i-size-baby-car-seat"]]},
-    {"id": "rotseat", "cat": "카시트", "name": "회전형 카시트 (뉴나 토들 넥스트)", "from": 0, "to": 48,
-     "range": "뒤보기 40~105cm, 18kg 미만",
-     "lines": ["뒤보기: 키 40~105cm", "앞보기: 15개월부터, 키 76~105cm"],
-     "caution": "끝나는 시기는 개월 수가 아니라 키 105cm 또는 18kg입니다. 표시한 48개월은 필터용 어림값이며 제조사 수치가 아닙니다.",
-     "src": [["뉴나 공식 사이트", "https://nunababy.com/kr/todl-next-convertible-car-seat"]]},
-    {"id": "gym", "cat": "아기체육관", "name": "피셔프라이스 디럭스 피아노 아기체육관", "from": 0, "to": 36,
-     "range": "권장 연령 0~36개월",
-     "lines": ["누워서 놀기 → 터미타임 → 앉아서 피아노 → 피아노만 떼어 들고 다니기"],
-     "caution": "",
-     "src": [["Mattel 공식 스토어", "https://shop.mattel.com/en-ca/products/fisher-price-deluxe-kick-play-piano-gym-fgg45-en-ca"]]}
-  ]
+ "checked": "2026-11-29",
+ "items": [
+  {
+   "id": "bouncer",
+   "cat": "바운서",
+   "name": "베이비뵨 바운서 밸런스 소프트",
+   "from": 0,
+   "to": 24,
+   "range": "3.5kg·53cm부터 13kg까지",
+   "lines": [
+    "바운서로는 9kg이 되거나 아기가 혼자 똑바로 앉으려 할 때까지",
+    "그 뒤에는 시트를 뒤집어 의자로 13kg까지"
+   ],
+   "caution": "같은 페이지 안에서 사용 연령이 사양에는 0~3세, 자주 묻는 질문에는 신생아~2세로 다르게 적혀 있어 짧은 쪽(2세)으로 표시했습니다. 몸무게 기준을 먼저 보세요.",
+   "src": [
+    [
+     "베이비뵨 제품 페이지",
+     "https://bb-prod-ko-kr.netlify.app/products/baby-bouncers/bouncer-balance-soft/light-pink-grey-cotton-jersey-light-grey"
+    ]
+   ],
+   "img": "bouncer"
+  },
+  {
+   "id": "jumperoo",
+   "cat": "점퍼루",
+   "name": "피셔프라이스 점퍼루",
+   "from": null,
+   "to": null,
+   "range": "최대 11.3kg",
+   "lines": [
+    "혼자 목을 가눌 수 있게 된 뒤부터",
+    "걷거나 기어 나올 수 있게 되면 사용 중지"
+   ],
+   "caution": "제조사가 개월 수가 아니라 발달 조건으로 기준을 정한 제품입니다. 아이마다 시기가 달라 개월 수 필터에는 넣지 않았습니다.",
+   "src": [
+    [
+     "Mattel 공식 스토어",
+     "https://shop.mattel.com/products/fisher-price-palm-paradise-jumperoo-hnr22"
+    ]
+   ],
+   "img": "jumperoo"
+  },
+  {
+   "id": "situp",
+   "cat": "앉기 의자",
+   "name": "피셔프라이스 싯미업 의자",
+   "from": null,
+   "to": null,
+   "range": "최대 11.3kg",
+   "lines": [
+    "혼자 목을 가눌 수 있게 된 뒤부터",
+    "기어 나오거나 걸을 수 있게 되면 사용 중지"
+   ],
+   "caution": "발달 조건으로 기준을 정한 제품이라 개월 수 필터에는 넣지 않았습니다.",
+   "src": [
+    [
+     "Mattel 공식 스토어",
+     "https://shop.mattel.com/products/fisher-price-kick-play-deluxe-sit-me-up-seat-hjc34"
+    ]
+   ],
+   "img": "situp"
+  },
+  {
+   "id": "carrier",
+   "cat": "아기띠",
+   "name": "에르고베이비 옴니 디럭스",
+   "from": 0,
+   "to": 36,
+   "range": "3.2kg·50.8cm부터 20.4kg까지",
+   "lines": [
+    "신생아 패드 없이 신생아부터",
+    "제조사 안내로는 보통 3~4세 무렵까지"
+   ],
+   "caution": "앞보기·힙·등 업기는 방향마다 최소 몸무게가 따로 있습니다. 제품 설명서의 방향별 기준을 확인하세요.",
+   "src": [
+    [
+     "에르고베이비 고객센터",
+     "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier"
+    ]
+   ],
+   "img": "carrier"
+  },
+  {
+   "id": "highchair",
+   "cat": "하이체어",
+   "name": "스토케 트립트랩",
+   "from": 0,
+   "to": 120,
+   "range": "신생아부터, 최대 사용 체중 136kg",
+   "lines": [
+    "0~6개월(최대 9kg): 뉴본세트와 함께",
+    "6~36개월: 베이비세트와 함께",
+    "36개월 이후: 의자만 단독으로"
+   ],
+   "caution": "시기마다 필요한 별매품이 다릅니다. 본체 값만 보지 말고 세트 값을 합쳐 비교하세요.",
+   "src": [
+    [
+     "29CM 상품 고시 정보",
+     "https://www.29cm.co.kr/products/3893932"
+    ],
+    [
+     "스토케 공식 사이트",
+     "https://www.stokke.com/KOR/ko-kr/category/%ED%95%98%EC%9D%B4%EC%B2%B4%EC%96%B4"
+    ]
+   ],
+   "img": "highchair"
+  },
+  {
+   "id": "infantseat",
+   "cat": "카시트",
+   "name": "바구니 카시트 (i-Size 인펀트, 예: 그라코 스너그라이드)",
+   "from": 0,
+   "to": 15,
+   "range": "키 40~87cm, 뒤보기 전용",
+   "lines": [
+    "신생아부터 약 15개월까지",
+    "키 87cm가 되면 다음 단계로"
+   ],
+   "caution": "i-Size 카시트는 개월 수가 아니라 키로 교체 시기를 정합니다.",
+   "src": [
+    [
+     "Graco 공식 사이트",
+     "https://gracobaby.eu/en/snugride-i-size-baby-car-seat"
+    ]
+   ],
+   "img": "infantseat"
+  },
+  {
+   "id": "rotseat",
+   "cat": "카시트",
+   "name": "회전형 카시트 (뉴나 토들 넥스트)",
+   "from": 0,
+   "to": 48,
+   "range": "뒤보기 40~105cm, 18kg 미만",
+   "lines": [
+    "뒤보기: 키 40~105cm",
+    "앞보기: 15개월부터, 키 76~105cm"
+   ],
+   "caution": "끝나는 시기는 개월 수가 아니라 키 105cm 또는 18kg입니다. 표시한 48개월은 필터용 어림값이며 제조사 수치가 아닙니다.",
+   "src": [
+    [
+     "뉴나 공식 사이트",
+     "https://nunababy.com/kr/todl-next-convertible-car-seat"
+    ]
+   ],
+   "img": "rotseat"
+  },
+  {
+   "id": "gym",
+   "cat": "아기체육관",
+   "name": "피셔프라이스 디럭스 피아노 아기체육관",
+   "from": 0,
+   "to": 36,
+   "range": "권장 연령 0~36개월",
+   "lines": [
+    "누워서 놀기 → 터미타임 → 앉아서 피아노 → 피아노만 떼어 들고 다니기"
+   ],
+   "caution": "",
+   "src": [
+    [
+     "Mattel 공식 스토어",
+     "https://shop.mattel.com/en-ca/products/fisher-price-deluxe-kick-play-piano-gym-fgg45-en-ca"
+    ]
+   ],
+   "img": "gym"
+  }
+ ]
 }
