@@ -8,7 +8,7 @@ data/toys.json     월령별 장난감
 src/assets/*       공통 CSS·JS (site/assets로 복사)
 출력: site/   (Cloudflare Pages: 빌드 명령 없음, 출력 폴더 site)
 """
-import json, os, shutil, html
+import json, os, shutil, html, hashlib, re
 from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -18,6 +18,11 @@ cfg, DIA, GEAR, TOYS, SUB = J('config.json'), J('diapers.json'), J('gear.json'),
 D = cfg['domain'].rstrip('/')
 MENU = {m['id']: m for m in cfg['menus']}
 esc = html.escape
+
+
+def _ver(m):
+    p = os.path.join(ROOT, 'src', m.group(1).lstrip('/'))
+    return f'{m.group(1)}?v={hashlib.md5(open(p, "rb").read()).hexdigest()[:8]}' if os.path.exists(p) else m.group(1)
 ad = lambda n: f'<div class="ad-slot" data-slot="{n}">{cfg["AD"]}</div>'
 emb = lambda i, o: f'<script type="application/json" id="{i}">{json.dumps(o, ensure_ascii=False).replace("</", "<\\/")}</script>'
 
@@ -45,6 +50,7 @@ def page(path, title, desc, body, active='', js='', noindex=False):
 <script src="/assets/app.js"></script>{js}</body></html>'''
     d = os.path.join(SITE, path.strip('/'))
     os.makedirs(d, exist_ok=True)
+    out = re.sub(r'(/assets/[\w./-]+\.(?:css|js|svg))(?=")', _ver, out)  # 파일이 바뀌면 주소도 바뀌어 예전 캐시가 쓰이지 않는다
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(out)
     return path
 
