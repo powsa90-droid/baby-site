@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   B.$('#dtable tbody').innerHTML=D.models.map(m=>{
     const us=D.stores.map(s=>m.offers[s.id]?m.offers[s.id].price/m.offers[s.id].count:Infinity),min=Math.min(...us),n=us.filter(isFinite).length;
     return `<tr><td><b>${m.brand} ${m.name}</b> <span class="badge ${m.type==='팬티'?'p':''}">${m.type}</span>${m.kg?`<small>${m.kg[0]}~${m.kg[1]}kg</small>`:''}</td>`+
-    D.stores.map((s,i)=>{const o=m.offers[s.id];return o?`<td class="n ${n>1&&us[i]===min?'best':''}"><a href="${o.url}" rel="nofollow noopener" target="_blank">${B.won(us[i])}<small>${o.pack} · ${B.won(o.price)}</small></a></td>`:'<td class="n none">확인 전</td>'}).join('')+'</tr>'}).join('');
+    D.stores.map((s,i)=>{const o=m.offers[s.id];return o?`<td class="n ${n>1&&us[i]===min?'best':''}"><a href="${o.url}" rel="${o.aff?'sponsored ':''}nofollow noopener" target="_blank">${B.won(us[i])}<small>${o.pack} · ${B.won(o.price)}</small></a></td>`:'<td class="n none">확인 전</td>'}).join('')+'</tr>'}).join('');
 
   function calc(k){
     const p=B.num(B.$('#c-price').value),c=B.num(B.$('#c-count').value),d=B.num(B.$('#c-day').value);
