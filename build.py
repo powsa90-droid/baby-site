@@ -69,10 +69,11 @@ def home():
 
 def diaper():
     body = f'''<h1 class="pt">기저귀·분유 단가 비교</h1>
+{'<p class="aff">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>' if cfg["aff"] else ''}
 <p class="lead">묶음 값이 아니라 한 장 값으로, 같은 제품을 판매처별로 비교합니다.</p>
 <h2>기저귀 장당 가격표</h2>
 <div class="tw"><table id="dtable"><thead><tr><th>제품</th>{"".join(f'<th style="text-align:right">{esc(s["name"])}</th>' for s in DIA["stores"])}</tr></thead><tbody></tbody></table></div>
-<p class="meta">같은 제품·같은 단계를 판매처별 1장당 가격으로 비교합니다. 칸마다 아래 줄은 묶음 구성과 판매가이고, 누르면 판매처 페이지로 갑니다. 가장 싼 곳은 색으로 표시합니다. 최근 확인일 {DIA["checked"]} · 쿠팡은 검색 결과에 표시된 판매가이며 와우 쿠폰·카드 할인은 반영하지 않았습니다. 코스트코는 온라인몰 판매금액(배송비 포함)이고 회원제입니다. "확인 전"은 아직 가격을 직접 확인하지 못한 칸입니다.</p>
+<p class="meta">같은 제품·같은 단계를 판매처별 1장당 가격으로 비교합니다. 칸마다 아래 줄은 묶음 구성과 판매가이고, 누르면 판매처 페이지로 갑니다. 가장 싼 곳은 색으로 표시합니다. 최근 확인일 {DIA["checked"]} · 쿠팡은 검색 결과에 표시된 판매가이며 와우 쿠폰·카드 할인은 반영하지 않았습니다. 쿠팡 칸의 링크는 쿠팡 파트너스 링크이며 해당 제품의 쿠팡 검색 결과로 이동합니다. 코스트코는 온라인몰 판매금액(배송비 포함)이고 회원제입니다. "확인 전"은 아직 가격을 직접 확인하지 못한 칸입니다.</p>
 {ad(1)}
 <h2>내가 본 가격으로 계산하기</h2>
 <div class="box calc"><div class="form"><div><label for="c-price">묶음 가격 (원)</label><input id="c-price" inputmode="numeric" placeholder="59900"></div>
