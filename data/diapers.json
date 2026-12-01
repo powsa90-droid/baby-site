@@ -3,6 +3,404 @@
  "diapers": [
   {
    "name": "하기스 네이처메이드 밴드형",
+   "sub": "1단계 · 신생아용",
+   "rank": 1,
+   "stage": 1,
+   "danawa": {
+    "pcode": "103066931",
+    "pack": "132매",
+    "count": 132,
+    "malls": [
+     [
+      "11번가",
+      39350
+     ],
+     [
+      "G마켓",
+      39360
+     ],
+     [
+      "옥션",
+      39360
+     ],
+     [
+      "늘담아Mall",
+      43200
+     ],
+     [
+      "롯데ON",
+      43600
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "132매",
+    "count": 132,
+    "price": 36300,
+    "link": "https://link.coupang.com/a/i71XkSS9ng",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/23613026432914-8eb0fd70-2fbc-4262-a15f-68b69dc35fd4.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/23613026432914-8eb0fd70-2fbc-4262-a15f-68b69dc35fd4.jpg"
+    }
+   }
+  },
+  {
+   "name": "팸퍼스 터치 오브 네이처 밴드형",
+   "sub": "1단계 · 신생아용",
+   "rank": 2,
+   "stage": 1,
+   "danawa": {
+    "pcode": "90705980",
+    "pack": "174매",
+    "count": 174,
+    "malls": [
+     [
+      "오늘의집",
+      80700
+     ],
+     [
+      "G마켓",
+      83900
+     ],
+     [
+      "옥션",
+      83900
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "174매",
+    "count": 174,
+    "price": 55990,
+    "link": "https://link.coupang.com/a/i71XnecRuS",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/04/28/14/1/892f59f3-3b7f-493d-b586-c866dddc94d9.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/04/28/14/1/892f59f3-3b7f-493d-b586-c866dddc94d9.jpg"
+    }
+   }
+  },
+  {
+   "name": "페넬로페 퍼스트클래스 밴드형",
+   "sub": "1단계 · 신생아용",
+   "rank": 3,
+   "stage": 1,
+   "danawa": {
+    "pcode": "21216605",
+    "pack": "180매",
+    "count": 180,
+    "malls": [
+     [
+      "이마트몰",
+      47800
+     ],
+     [
+      "신세계몰",
+      47800
+     ],
+     [
+      "SSG.COM",
+      47800
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "120매",
+    "count": 120,
+    "price": 26600,
+    "link": "https://link.coupang.com/a/i71XputSSG",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/181803540323403-b525b344-dec4-4e54-9d59-7a913f106411.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/181803540323403-b525b344-dec4-4e54-9d59-7a913f106411.jpg"
+    }
+   }
+  },
+  {
+   "name": "모모래빗 에코씽씽 밴드형",
+   "sub": "신생아용(NB)",
+   "rank": 5,
+   "stage": 1,
+   "danawa": {
+    "pcode": "124805896",
+    "pack": "168매",
+    "count": 168,
+    "malls": [
+     [
+      "옥션",
+      55530
+     ],
+     [
+      "G마켓",
+      55540
+     ],
+     [
+      "11번가",
+      67900
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "168매",
+    "count": 168,
+    "price": 52900,
+    "link": "https://link.coupang.com/a/i71XrWRSPA",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/185193425842154-de01b4ef-c58a-4a78-9402-a1fe8e2e61e3.png",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/185193425842154-de01b4ef-c58a-4a78-9402-a1fe8e2e61e3.png"
+    }
+   }
+  },
+  {
+   "name": "하기스 네이처메이드 밴드형",
+   "sub": "2단계 · 소형",
+   "rank": 1,
+   "stage": 2,
+   "danawa": {
+    "pcode": "104043890",
+    "pack": "116매",
+    "count": 116,
+    "malls": [
+     [
+      "11번가",
+      39350
+     ],
+     [
+      "G마켓",
+      39360
+     ],
+     [
+      "옥션",
+      39360
+     ],
+     [
+      "롯데ON",
+      55180
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "116매",
+    "count": 116,
+    "price": 38130,
+    "link": "https://link.coupang.com/a/i71XuHsN0m",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/16848740557917-829d0ab5-87bf-4b14-a0c5-e275eb7068e6.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/16848740557917-829d0ab5-87bf-4b14-a0c5-e275eb7068e6.jpg"
+    }
+   }
+  },
+  {
+   "name": "팸퍼스 터치 오브 네이처 밴드형",
+   "sub": "2단계 · 소형",
+   "rank": 2,
+   "stage": 2,
+   "danawa": {
+    "pcode": "90705995",
+    "pack": "156매",
+    "count": 156,
+    "malls": [
+     [
+      "옥션",
+      50470
+     ],
+     [
+      "G마켓",
+      50480
+     ],
+     [
+      "11번가",
+      67990
+     ],
+     [
+      "오늘의집",
+      80700
+     ],
+     [
+      "롯데ON",
+      97060
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "156매",
+    "count": 156,
+    "price": 55990,
+    "link": "https://link.coupang.com/a/i71XxnvyRU",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/04/28/14/3/db919ebd-3b82-469b-a2c3-85aede8b7b2d.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/04/28/14/3/db919ebd-3b82-469b-a2c3-85aede8b7b2d.jpg"
+    }
+   }
+  },
+  {
+   "name": "페넬로페 뉴 미라클 올데이 밴드형",
+   "sub": "2단계 · 소형",
+   "rank": 3,
+   "stage": 2,
+   "danawa": {
+    "pcode": "72758528",
+    "pack": "208매",
+    "count": 208,
+    "malls": [
+     [
+      "이마트몰",
+      55000
+     ],
+     [
+      "SSG.COM",
+      55000
+     ],
+     [
+      "신세계몰",
+      55000
+     ],
+     [
+      "11번가",
+      67400
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "156매",
+    "count": 156,
+    "price": 34420,
+    "link": "https://link.coupang.com/a/i71XAmSc2e",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/465068160713613-4c34f62c-93bd-45fe-a675-1fadf03196df.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/465068160713613-4c34f62c-93bd-45fe-a675-1fadf03196df.jpg"
+    }
+   }
+  },
+  {
+   "name": "킨도 오슬림 밴드형",
+   "sub": "2단계 · 소형",
+   "rank": 4,
+   "stage": 2,
+   "danawa": {
+    "pcode": "21228962",
+    "pack": "152매",
+    "count": 152,
+    "malls": [
+     [
+      "G마켓",
+      60750
+     ],
+     [
+      "옥션",
+      60750
+     ],
+     [
+      "11번가",
+      62100
+     ],
+     [
+      "GS SHOP",
+      67500
+     ],
+     [
+      "홈&쇼핑",
+      68000
+     ],
+     [
+      "현대Hmall",
+      68250
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "152매",
+    "count": 152,
+    "price": 49030,
+    "link": "https://link.coupang.com/a/i71XCWFM2m",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/198165425989627-c56ad2c9-61e3-45b8-98a9-ae0072f561d8.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/198165425989627-c56ad2c9-61e3-45b8-98a9-ae0072f561d8.jpg"
+    }
+   }
+  },
+  {
+   "name": "모모래빗 에코씽씽 밴드형",
+   "sub": "소형(S)",
+   "rank": 5,
+   "stage": 2,
+   "danawa": {
+    "pcode": "21226334",
+    "pack": "144매",
+    "count": 144,
+    "malls": [
+     [
+      "11번가",
+      49290
+     ],
+     [
+      "G마켓",
+      50310
+     ],
+     [
+      "롯데홈쇼핑",
+      51990
+     ],
+     [
+      "롯데ON",
+      53670
+     ],
+     [
+      "옥션",
+      54200
+     ],
+     [
+      "신세계몰",
+      55900
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "144매",
+    "count": 144,
+    "price": 43930,
+    "link": "https://link.coupang.com/a/i71XGIT2tw",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/5e3a/a468df16911aa1a6520e7ba3f7afdc441ccf312f4ab2cb4106811f54e078.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/5e3a/a468df16911aa1a6520e7ba3f7afdc441ccf312f4ab2cb4106811f54e078.jpg"
+    }
+   }
+  },
+  {
+   "name": "마미포코 무표백 밴드형",
+   "sub": "2단계 · 소형",
+   "rank": 7,
+   "stage": 2,
+   "danawa": {
+    "pcode": "106757048",
+    "pack": "108매",
+    "count": 108,
+    "malls": [
+     [
+      "11번가",
+      49280
+     ],
+     [
+      "G마켓",
+      49290
+     ],
+     [
+      "옥션",
+      49290
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "216매",
+    "count": 216,
+    "price": 52390,
+    "link": "https://link.coupang.com/a/i71XI6dQY0",
+    "photo": {
+     "img": "https://thumbnail6.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/06/18/14/4/983edf4f-f781-4cf6-8dde-a0c66b851162.jpg",
+     "img2x": "https://thumbnail6.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/18/14/4/983edf4f-f781-4cf6-8dde-a0c66b851162.jpg"
+    }
+   }
+  },
+  {
+   "name": "하기스 네이처메이드 밴드형",
    "sub": "3단계 · 중형",
    "rank": 1,
    "danawa": {
@@ -278,5 +676,9 @@
    },
    "src": "https://www.kurly.com/goods/1000145555"
   }
- ]
+ ],
+ "price_checked": {
+  "1": "2026-12-01",
+  "2": "2026-12-01"
+ }
 }
