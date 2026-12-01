@@ -41,7 +41,8 @@
      "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/72929072323289-4213d8fc-ed3e-40d5-8b5d-979dc2024b61.jpg",
      "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/72929072323289-4213d8fc-ed3e-40d5-8b5d-979dc2024b61.jpg"
     }
-   }
+   },
+   "stage": 3
   },
   {
    "name": "팸퍼스 액티브 베이비 밴드형",
@@ -71,7 +72,8 @@
      "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/prod/cf7e855c-c0af-4dbd-b41f-30f88536d644_fixing_v2_esrgan_tuned.png",
      "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/cf7e855c-c0af-4dbd-b41f-30f88536d644_fixing_v2_esrgan_tuned.png"
     }
-   }
+   },
+   "stage": 3
   },
   {
    "name": "페넬로페 뉴 미라클 올데이 밴드형",
@@ -105,7 +107,8 @@
      "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/464905770774099-e202045b-c1d2-41e1-b3bb-600217e16bfd.jpg",
      "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/464905770774099-e202045b-c1d2-41e1-b3bb-600217e16bfd.jpg"
     }
-   }
+   },
+   "stage": 3
   },
   {
    "name": "킨도 오슬림 밴드형",
@@ -147,7 +150,8 @@
      "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/358811366599824-8916f38f-ceb1-43f0-b26f-fcfbe335ad55.jpg",
      "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/358811366599824-8916f38f-ceb1-43f0-b26f-fcfbe335ad55.jpg"
     }
-   }
+   },
+   "stage": 3
   },
   {
    "name": "모모래빗 에코씽씽 밴드형",
@@ -189,7 +193,8 @@
      "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/1d6f/746f0fb2e8a1449d3337d9a4b00bb7bb4b2b819d31def236978ca1c65222.jpg",
      "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/1d6f/746f0fb2e8a1449d3337d9a4b00bb7bb4b2b819d31def236978ca1c65222.jpg"
     }
-   }
+   },
+   "stage": 3
   },
   {
    "name": "마미포코 무표백 밴드형",
@@ -231,161 +236,47 @@
      "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/06/18/14/4/9d474745-cfcf-4ca0-bb6d-cc28560691ac.jpg",
      "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/18/14/4/9d474745-cfcf-4ca0-bb6d-cc28560691ac.jpg"
     }
-   }
+   },
+   "stage": 3
   }
  ],
- "formula": [
+ "stages": [
   {
-   "name": "남양 아이엠마더",
-   "sub": "1단계 · 800g",
-   "rank": 1,
-   "danawa": {
-    "pcode": "21235715",
-    "pack": "800g×6캔",
-    "grams": 4800,
-    "malls": [
-     [
-      "롯데ON",
-      141690
-     ],
-     [
-      "11번가",
-      191140
-     ],
-     [
-      "G마켓",
-      199300
-     ],
-     [
-      "신세계라이브쇼핑",
-      200250
-     ],
-     [
-      "보리보리",
-      200500
-     ]
-    ]
-   }
+   "n": 1,
+   "label": "신생아용",
+   "kg": "3~4.5kg",
+   "months": "태어나서 생후 1개월 무렵까지"
   },
   {
-   "name": "매일 앱솔루트 명작 2FL",
-   "sub": "1단계 · 800g",
-   "rank": 2,
-   "danawa": {
-    "pcode": "21228914",
-    "pack": "800g×3캔",
-    "grams": 2400,
-    "malls": [
-     [
-      "옥션",
-      60750
-     ],
-     [
-      "G마켓",
-      60750
-     ],
-     [
-      "롯데ON",
-      64130
-     ],
-     [
-      "11번가",
-      66000
-     ],
-     [
-      "보리보리",
-      67160
-     ]
-    ]
-   }
+   "n": 2,
+   "label": "소형",
+   "kg": "4~8kg",
+   "months": "생후 1~6개월 무렵"
   },
   {
-   "name": "힙 콤비오틱 유기농",
-   "sub": "1단계 · 800g",
-   "rank": 3,
-   "danawa": {
-    "pcode": "21212738",
-    "pack": "800g×1캔",
-    "grams": 800,
-    "malls": [
-     [
-      "옥션",
-      44820
-     ],
-     [
-      "현대Hmall",
-      45320
-     ],
-     [
-      "11번가",
-      46820
-     ],
-     [
-      "롯데ON",
-      48560
-     ],
-     [
-      "G마켓",
-      48570
-     ]
-    ]
-   }
+   "n": 3,
+   "label": "중형",
+   "kg": "6~10kg",
+   "months": "생후 3~12개월 무렵"
+  }
+ ],
+ "stage_basis": "하기스 네이처메이드 밴드형",
+ "sizes": [
+  {
+   "brand": "하기스 네이처메이드 밴드형",
+   "kg": {
+    "1": "3~4.5kg",
+    "2": "4~8kg",
+    "3": "6~10kg"
+   },
+   "src": "https://m.ssg.com/item/itemView.ssg?itemId=1000736197388"
   },
   {
-   "name": "파스퇴르 위드맘 제왕",
-   "sub": "1단계 · 750g",
-   "rank": 4,
-   "danawa": {
-    "pcode": "21237764",
-    "pack": "750g×4캔",
-    "grams": 3000,
-    "malls": [
-     [
-      "11번가",
-      135230
-     ],
-     [
-      "옥션",
-      139590
-     ],
-     [
-      "G마켓",
-      139590
-     ]
-    ]
-   }
-  },
-  {
-   "name": "일동후디스 산양분유 시그니처",
-   "sub": "1단계 · 800g",
-   "rank": 6,
-   "danawa": {
-    "pcode": "66510050",
-    "pack": "800g×1캔",
-    "grams": 800,
-    "malls": [
-     [
-      "이마트몰",
-      49410
-     ],
-     [
-      "롯데마트몰",
-      49410
-     ],
-     [
-      "SSG.COM",
-      49410
-     ],
-     [
-      "옥션",
-      50960
-     ],
-     [
-      "G마켓",
-      50970
-     ]
-    ]
-   }
+   "brand": "킨도 오슬림 밴드형",
+   "kg": {
+    "2": "3~5kg"
+   },
+   "src": "https://www.kurly.com/goods/1000145555"
   }
  ]
 }
