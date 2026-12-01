@@ -25,7 +25,12 @@
     "img2x": "https://thumbnail4.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/34ea/ffff10929b947135bc826048e46a768fb77b37893c6f8d9f01f637df2a82.jpg",
     "link": "https://link.coupang.com/a/i7qSbfREpo",
     "title": "베이비뵨 밸런스 소프트 메쉬 바운서"
-   }
+   },
+   "best": "아기 몸짓만으로 살랑살랑 흔들리는 메쉬 바운서",
+   "reviews": [
+    "수동으로 안 흔들어도 애기 몸부림으로 살랑살랑 흔들려요",
+    "메쉬 소재라 통기성이 좋아서 아기가 땀이 차지 않고 편안해 보여요"
+   ]
   },
   {
    "id": "jumperoo",
@@ -55,7 +60,12 @@
     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/7d9c851b-8028-5b0b-9910-5cdc48877981.png",
     "link": "https://link.coupang.com/a/i7wVAySAuG",
     "title": "졸리점퍼 스탠드 점퍼루"
-   }
+   },
+   "best": "문틀 없이 거실 어디서나 세워 쓰는 스탠드형 점퍼루",
+   "reviews": [
+    "다리도 튼튼해서 팡팡 뛰어도 전혀 불안하지않아요",
+    "한달정도 지나니까 진짜 잘타고 너무 좋아해요"
+   ]
   },
   {
    "id": "situp",
@@ -85,7 +95,12 @@
     "img2x": "https://t5a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/1867927451266050-362db01a-d764-4641-8a07-dc36c6fb42fb.jpg",
     "link": "https://link.coupang.com/a/i7wVL381VA",
     "title": "에시앙 범보의자 P에디션 크라운 풀세트"
-   }
+   },
+   "best": "백일상 사진부터 이유식, 바퀴 카트 놀이까지 한 번에",
+   "reviews": [
+    "크라운 라이너가 너무 귀여운 범보의자!",
+    "이유식 시작 전 앉기 연습용으로 제격!"
+   ]
   },
   {
    "id": "carrier",
@@ -111,7 +126,11 @@
     "img2x": "https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/25/11/5/41e73085-f208-46ea-a9eb-b5b7ce19c6b6.jpg",
     "link": "https://link.coupang.com/a/i7qTfl8aoS",
     "title": "에르고베이비 옴니 디럭스 메쉬 아기띠"
-   }
+   },
+   "best": "허리 벨트가 받쳐 줘서 어깨 부담이 적은 신생아용 아기띠",
+   "reviews": [
+    "안정적으로 허리까지 받쳐주니 어깨가 전혀안아파요!!"
+   ]
   },
   {
    "id": "highchair",
@@ -142,7 +161,12 @@
     "img2x": "https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7dff/bc1c2b43bffd0bca0fa4633a351d80e47ea659d1d9fecfd199583eddf03e.png",
     "link": "https://link.coupang.com/a/i7qUXnYRc4",
     "title": "스토케 트립트랩 하이체어"
-   }
+   },
+   "best": "높이를 바꿔 가며 아기 때부터 어른까지 쓰는 의자",
+   "reviews": [
+    "이유식 자세가 바로 잡히는 하이체어",
+    "역시 국민템인가봐요"
+   ]
   },
   {
    "id": "infantseat",
@@ -168,7 +192,9 @@
     "img2x": "https://thumbnail3.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/a35f/6f426eeeed3f71e2869cfd8203d4fc95b2898750f5615bb2f2bd325bf588.jpg",
     "link": "https://link.coupang.com/a/i7wVXNEWiW",
     "title": "맥시코시 페블 360 에센셜 신생아 카시트"
-   }
+   },
+   "best": "전용 베이스에 끼우면 한 손으로 360도 돌아가는 바구니 카시트",
+   "reviews": []
   },
   {
    "id": "rotseat",
@@ -194,7 +220,12 @@
     "img2x": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/33379905283817-01d6538b-23a2-4855-b7a6-22bb9ed55d96.png",
     "link": "https://link.coupang.com/a/i7qUMHs5Cv",
     "title": "뉴나 토들넥스트 아이사이즈 회전형 카시트"
-   }
+   },
+   "best": "빙글 돌려서 태우고 내리기 편한 회전형 카시트",
+   "reviews": [
+    "회전도 부드러워 태우고 내리게 하기 아주 편해요",
+    "막상 설치해보니 베이스가 매우 견고합니다"
+   ]
   },
   {
    "id": "gym",
@@ -219,7 +250,9 @@
     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f40b/3cfda7a0445208061cc0dfed3696511dfe641148245283277e57844973e6.jpg",
     "link": "https://link.coupang.com/a/i7qWr0en00",
     "title": "피셔프라이스 디럭스 킥 앤 플레이 피아노 아기체육관"
-   }
+   },
+   "best": "누워서 발로 차는 피아노를 떼면 들고 다니는 장난감으로",
+   "reviews": []
   }
  ],
  "checked_photo": "2026-12-01"
