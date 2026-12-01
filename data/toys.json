@@ -1,8 +1,40 @@
 {
- "checked": "2026-11-29",
- "signal": "Mattel 공식 스토어의 피셔프라이스 인기 상품 목록",
- "signal_url": "https://shop.mattel.com/collections/fisher-price-best-sellers",
+ "checked": "2026-12-01",
+ "signal": "맘맘 카테고리별 육아용품 국민템랭킹(2026년 12월 기준)",
+ "signal_url": "https://mom-mom.net/ranking",
  "items": [
+  {
+   "name": "타이니러브 클래식 모빌",
+   "play": "보기·듣기",
+   "from": 0,
+   "to": null,
+   "age": "0개월부터",
+   "url": "https://www.coupang.com/vp/products/8493356907",
+   "srcname": "쿠팡 상품 정보",
+   "img": "plush",
+   "photo": {
+    "img": "https://t2c.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/075f/80e9a6f4fc513dfd535cffcdf02f6d950d1021933e245b15fa0d026569bd.jpg",
+    "img2x": "https://t2c.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/075f/80e9a6f4fc513dfd535cffcdf02f6d950d1021933e245b15fa0d026569bd.jpg",
+    "link": "https://link.coupang.com/a/i7wXLZxppk",
+    "title": "타이니러브 뉴 클래식 포레스트 모빌 + 홀더 + 흑백모빌"
+   }
+  },
+  {
+   "name": "튤립 사운드북",
+   "play": "듣기·흔들기",
+   "from": 0,
+   "to": 60,
+   "age": "0~5세",
+   "url": "https://www.coupang.com/vp/products/413664",
+   "srcname": "쿠팡 상품 정보",
+   "img": "keys",
+   "photo": {
+    "img": "https://thumbnail9.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/429a/39cc62fa27ff495495b26d34200e72b45dbbb0c7ad90053590add28b7a14.jpg",
+    "img2x": "https://thumbnail9.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/429a/39cc62fa27ff495495b26d34200e72b45dbbb0c7ad90053590add28b7a14.jpg",
+    "link": "https://link.coupang.com/a/i7wXXM07no",
+    "title": "튤립 사운드북 오감 놀이 동요"
+   }
+  },
   {
    "name": "수달 인형 (Soothe 'n Snuggle Otter)",
    "play": "재우기·안정",
@@ -16,7 +48,8 @@
     "img2x": "https://thumbnail7.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6395/e6b9b0ac30ed7c5cc2a5caee1aa5d3759b64e23df9749951f332bfcea515.jpg",
     "link": "https://link.coupang.com/a/i7qWCyB1C8",
     "title": "피셔프라이스 잘자 해달 (일본 판매 모델 GHL41)"
-   }
+   },
+   "srcname": "Mattel 공식 스토어"
   },
   {
    "name": "디럭스 피아노 아기체육관",
@@ -31,61 +64,72 @@
     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f40b/3cfda7a0445208061cc0dfed3696511dfe641148245283277e57844973e6.jpg",
     "link": "https://link.coupang.com/a/i7qWr0en00",
     "title": "피셔프라이스 디럭스 킥 앤 플레이 피아노 아기체육관"
+   },
+   "srcname": "Mattel 공식 스토어"
+  },
+  {
+   "name": "블루래빗 꼬꼬맘",
+   "play": "터미타임·배밀이",
+   "from": 0,
+   "to": null,
+   "age": "0세부터",
+   "url": "https://m.yes24.com/goods/detail/68284766",
+   "srcname": "출판사 상품 정보(예스24)",
+   "img": "keys",
+   "photo": {
+    "img": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/7515/8df66a7fbf90d8b2927a485906b4f558791327be4f5901273537ae03b531.jpg",
+    "img2x": "https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7515/8df66a7fbf90d8b2927a485906b4f558791327be4f5901273537ae03b531.jpg",
+    "link": "https://link.coupang.com/a/i7wX9nsrOT",
+    "title": "아기와 놀아주는 꼬꼬맘"
    }
   },
   {
-   "name": "놀이 열쇠 (Laugh & Learn Play & Go Keys)",
-   "play": "쥐고 누르기",
-   "from": 6,
-   "to": 36,
-   "age": "6~36개월",
-   "url": "https://shop.mattel.com/products/laugh-learn-play-go-keys-gjw18",
-   "img": "keys"
+   "name": "코니스 에듀테이블",
+   "play": "누르기·잡고 서기",
+   "from": 0,
+   "to": null,
+   "age": "0개월부터",
+   "url": "https://www.coupang.com/vp/products/4774836935",
+   "srcname": "쿠팡 상품 정보",
+   "img": "remote",
+   "photo": {
+    "img": "https://thumbnail14.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/546e/ff05699ef86a027b0a69c94281b1bcbd913068a276bad7414abe26db8365.jpg",
+    "img2x": "https://thumbnail14.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/546e/ff05699ef86a027b0a69c94281b1bcbd913068a276bad7414abe26db8365.jpg",
+    "link": "https://link.coupang.com/a/i7wZgHaJsi",
+    "title": "코니스 에듀테이블"
+   }
   },
   {
-   "name": "리모컨 장난감 (Stream & Learn Remote)",
-   "play": "쥐고 누르기",
-   "from": 6,
-   "to": 36,
-   "age": "6~36개월",
-   "url": "https://shop.mattel.com/products/laugh-learn-stream-learn-remote-baby-toyfisher-price-hft69",
-   "img": "remote"
-  },
-  {
-   "name": "걸음마 보조기 (2-Sided Steady Speed Walker)",
+   "name": "브이텍 걸음마 학습기",
    "play": "잡고 서기·걸음마",
    "from": 6,
-   "to": 36,
-   "age": "6~36개월",
-   "url": "https://shop.mattel.com/products/fisher-price-2-sided-steady-speed-walker-hft72",
-   "img": "walker"
-  },
-  {
-   "name": "큰 링 쌓기 (Giant Rock-A-Stack)",
-   "play": "쌓기·끼우기",
-   "from": 12,
    "to": null,
-   "age": "12개월부터",
-   "url": "https://shop.mattel.com/products/fisher-price-giant-rock-a-stack-gjw15",
-   "img": "rings"
+   "age": "6개월부터",
+   "url": "https://www.coupang.com/vp/products/2212627392",
+   "srcname": "쿠팡 상품 정보",
+   "img": "walker",
+   "photo": {
+    "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/4d51/b9ecf5f8879b18fa086c2475225f0bfb82c53ab952347384b08a9f7b5f11.jpg",
+    "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/4d51/b9ecf5f8879b18fa086c2475225f0bfb82c53ab952347384b08a9f7b5f11.jpg",
+    "link": "https://link.coupang.com/a/i7wZsKmCnk",
+    "title": "브이텍 걸음마 학습기 한영버전"
+   }
   },
   {
-   "name": "리틀피플 스쿨버스",
+   "name": "피에스타 원목 디럭스 주방놀이",
    "play": "역할놀이",
-   "from": 12,
-   "to": 60,
-   "age": "1~5세",
-   "url": "https://shop.mattel.com/products/little-people-big-yellow-school-bus-glt75",
-   "img": "bus"
-  },
-  {
-   "name": "리틀피플 ABC 동물 기차",
-   "play": "역할놀이",
-   "from": 12,
-   "to": 60,
-   "age": "1~5세",
-   "url": "https://shop.mattel.com/products/little-people-big-abc-animal-train-hcl79",
-   "img": "train"
+   "from": 36,
+   "to": null,
+   "age": "36개월부터",
+   "url": "https://www.coupang.com/vp/products/149264648",
+   "srcname": "쿠팡 상품 정보",
+   "img": "bus",
+   "photo": {
+    "img": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2020/06/25/16/6/e9d6c33b-72c4-453a-9528-ef309d731dda.jpg",
+    "img2x": "https://t3c.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2020/06/25/16/6/e9d6c33b-72c4-453a-9528-ef309d731dda.jpg",
+    "link": "https://link.coupang.com/a/i7xkYoT9hI",
+    "title": "피에스타 원목 디럭스 주방놀이"
+   }
   }
  ]
 }
