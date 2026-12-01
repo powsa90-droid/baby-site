@@ -1,16 +1,5 @@
-// 사용 기간 사전: 개월 수 필터 + 대여·구매 비교
+// 국민템 사용 시기: 대여·구매 비교
 document.addEventListener('DOMContentLoaded',()=>{
-  const G=B.data('d-gear').items;
-  function draw(){
-    const m=B.num(B.$('#mo').value);let on=0;
-    G.forEach(g=>{const el=document.getElementById('g-'+g.id);el.classList.remove('on','off');
-      const u=el.querySelector('.bar u');
-      if(g.from===null||!isFinite(m)){if(u)u.style.display='none';return}
-      const ok=m>=g.from&&(g.to===null||m<=g.to);el.classList.add(ok?'on':'off');if(ok)on++;
-      if(u){u.style.display='block';u.style.left=Math.min(100,m/48*100)+'%'}});
-    B.$('#momsg').textContent=isFinite(m)?`${m}개월에 제조사 기준 범위 안에 있는 품목은 ${on}개입니다. 발달 조건으로만 기준이 정해진 품목은 흐리게 하지 않았습니다.`:'';
-  }
-  B.$('#mo').addEventListener('input',draw);draw();
   function calc(k){
     const buy=B.num(B.$('#r-buy').value),sell=B.num(B.$('#r-sell').value)||0,rent=B.num(B.$('#r-rent').value),mo=B.num(B.$('#r-mo').value);
     if(!isFinite(buy)||!isFinite(rent)||!isFinite(mo)){B.$('#r-res').innerHTML='<p class="meta">구매가, 월 대여료, 쓸 개월 수를 넣어 주세요.</p>';return}

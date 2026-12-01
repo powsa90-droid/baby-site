@@ -1,4 +1,4 @@
-// 육아노트 공통 스크립트: 쌍둥이 전환, 숫자 표시, 데이터 읽기
+// 육아사전 공통 스크립트: 쌍둥이 전환, 숫자 표시, 데이터 읽기
 const B={
   $:s=>document.querySelector(s),$$:s=>[...document.querySelectorAll(s)],
   won:n=>isFinite(n)?Math.round(n).toLocaleString('ko-KR')+'원':'-',
