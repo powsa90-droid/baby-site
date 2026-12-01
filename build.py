@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""육아노트 정적 사이트 빌드.
+"""육아사전 정적 사이트 빌드.
 
 data/config.json   사이트 설정·메뉴
 data/diapers.json  기저귀 가격 (주 1회 갱신 작업이 이 파일만 고친다)
-data/gear.json     육아용품 사용 기간 사전
-data/toys.json     월령별 장난감
+data/gear.json     국민템 사용 시기 (육아용품 + 장난감)
 src/assets/*       공통 CSS·JS (site/assets로 복사)
 출력: site/   (Cloudflare Pages: 빌드 명령 없음, 출력 폴더 site)
 """
@@ -14,7 +13,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, 'site')
 J = lambda n: json.load(open(os.path.join(ROOT, 'data', n), encoding='utf-8'))
-cfg, DIA, GEAR, TOYS, SUB = J('config.json'), J('diapers.json'), J('gear.json'), J('toys.json'), J('subsidy.json')
+cfg, DIA, GEAR, SUB = J('config.json'), J('diapers.json'), J('gear.json'), J('subsidy.json')
 D = cfg['domain'].rstrip('/')
 MENU = {m['id']: m for m in cfg['menus']}
 esc = html.escape
@@ -80,10 +79,10 @@ def home():
         else:
             cards += f'<a class="mcard soon" href="/{m["id"]}/"><div class="e">{m["emoji"]}</div><h3>{esc(m["name"])}</h3><p>{esc(m["desc"])}</p><span class="tag">준비 중</span></a>'
     body = f'''<section class="hero"><h1>육아는 처음이라도,<br><em>준비는 똑똑하게</em></h1>
-<p>기저귀는 어디가 제일 싼지, 바운서는 언제까지 쓰는지, 우리 동네 출산지원금은 얼마인지. 초보 엄마·아빠가 가장 먼저 찾는 것들을 한곳에 모았습니다.</p>
-<div class="chips"><span class="chip">🧷 기저귀·분유 최저가</span><span class="chip">🧸 개월 수별 장난감</span><span class="chip">💰 우리 동네 지원금</span><span class="chip">👶👶 쌍둥이 모드</span></div></section>
+<p>기저귀는 몇 단계부터 사야 하는지, 바운서는 언제까지 쓰는지, 우리 동네 출산지원금은 얼마인지. 첫아이를 준비하는 엄마·아빠가 차례차례 찾아볼 수 있게 모았습니다.</p>
+<div class="chips"><span class="chip">🧷 기저귀 단계별 가격</span><span class="chip">🧸 국민템 사용 시기</span><span class="chip">💰 우리 동네 지원금</span><span class="chip">👶👶 쌍둥이 모드</span></div></section>
 <div class="grid">{cards}</div>{ad(1)}'''
-    return page('/', cfg['name'], cfg['tagline'] + '. 기저귀 단가, 육아용품 사용 기간, 월령별 장난감을 확인한 날짜와 출처와 함께 봅니다.', body)
+    return page('/', cfg['name'], cfg['tagline'] + '. 기저귀 단계와 가격, 국민템 사용 시기, 우리 동네 지원금을 차례대로 찾아봅니다.', body)
 
 
 def price_card(x, kind):
@@ -114,18 +113,22 @@ def price_card(x, kind):
 
 
 def diaper():
-    dc = ''.join(price_card(x, 'd') for x in DIA['diapers'])
-    fc = ''.join(price_card(x, 'f') for x in DIA['formula'])
-    body = f'''<h1 class="pt">기저귀·분유 최저가</h1>
+    secs = ''
+    for st in DIA['stages']:
+        n = st['n']
+        cards = ''.join(price_card(x, 'd') for x in DIA['diapers'] if x['stage'] == n)
+        notes = ''.join(f'<li><b>{esc(b["brand"])}</b> {esc(b["note"])}</li>' for b in DIA.get('brands', []))
+        secs += (f'<section class="stage" id="s{n}"><h2>{n}단계 <small class="h2s">{esc(st["label"])} · {esc(st["kg"])} · {esc(st["months"])}</small></h2>'
+                 + (f'<ul class="bnote">{notes}</ul>' if notes else '')
+                 + (f'<div class="cards">{cards}</div>' if cards else '<p class="meta">이 단계의 제품별 가격은 준비 중입니다.</p>')
+                 + '</section>')
+    body = f'''<h1 class="pt">기저귀, 몇 단계를 언제 쓸까</h1>
 {AFF_NOTE}
-<p class="lead">같은 제품, 어디서 사야 제일 쌀까요? 묶음 값이 아니라 한 장·100g 값으로 판매처를 나란히 놓았습니다.</p>
-<h2>기저귀 <small class="h2s">밴드형 3단계(중형)</small></h2>
-<div class="cards">{dc}</div>
+{secs}
 {ad(1)}
-<h2>분유 <small class="h2s">1단계</small></h2>
-<div class="cards">{fc}</div>
-<p class="meta">가격 확인 {DIA["checked"]} · 쿠팡은 판매가, 나머지는 다나와에 올라온 판매처별 최저가입니다. 쿠폰·카드 할인과 일부 판매처의 배송비는 반영하지 않아 실제 결제 금액과 다를 수 있습니다. 묶음 구성이 판매처마다 달라 한 장·100g 값으로 비교합니다. 분유는 쿠팡 파트너스에서 상품이 검색되지 않아 구매 링크 없이 가격만 싣습니다. 브랜드 순위는 맘맘 국민템랭킹(2026년 12월) 기준입니다. 가격은 주 1회 갱신합니다.</p>'''
-    return page('/diaper/', '기저귀·분유 최저가 비교 - 하기스·팸퍼스·킨도·앱솔루트', '국민 기저귀와 분유를 쿠팡·G마켓·11번가 등 판매처별 가격과 한 장·100g 값으로 비교합니다.', body, 'diaper')
+<p class="meta">가격 확인 {DIA["checked"]} · 쿠팡은 판매가, 나머지는 다나와에 올라온 판매처별 최저가입니다. 쿠폰·카드 할인과 일부 판매처의 배송비는 반영하지 않아 실제 결제 금액과 다를 수 있습니다. 묶음 구성이 판매처마다 달라 한 장 값으로 비교합니다. 브랜드 순위는 맘맘 국민템랭킹(2026년 12월) 기준입니다. 가격은 주 1회 갱신합니다.</p>
+<p class="meta">단계 제목의 체중은 {esc(DIA["stage_basis"])} 기준이고, 같은 단계라도 브랜드마다 권장 체중이 다릅니다. 월령은 세계보건기구(WHO) 성장 기준의 월령별 체중 중간값으로 환산한 대략의 시기라서, 아이 몸무게를 먼저 보세요.</p>'''
+    return page('/diaper/', '기저귀 단계별 사용 시기와 최저가 - 하기스·팸퍼스·킨도', '기저귀 1·2·3단계를 몇 kg, 몇 개월에 쓰는지 보고 쿠팡·G마켓·11번가 등 판매처별 한 장 값을 비교합니다.', body, 'diaper')
 
 def sell(x):
     out = f'<p class="best"><b>가장 큰 장점</b>{esc(x["best"])}</p>' if x.get('best') else ''
@@ -137,19 +140,27 @@ def sell(x):
 
 
 def gear():
-    cards = ''
-    for g in GEAR['items']:
-        bar = ''
-        if g['from'] is not None:
-            l, w = g['from'] / 48 * 100, (min(g['to'] if g['to'] is not None else 48, 48) - g['from']) / 48 * 100
-            bar = f'<div class="bar" title="0~48개월 눈금"><i style="left:{l:.1f}%;width:{w:.1f}%"></i><u style="display:none"></u></div>'
-        cards += f'<div class="g" id="g-{g["id"]}">{pic(g, g["cat"])}<span class="cat">{esc(g["cat"])}</span><span class="now">지금 사용 범위</span><h3>{esc(g["name"])}</h3><span class="range">{esc(g["range"])}</span>{sell(g)}</div>'
-    body = f'''<h1 class="pt">육아용품 사용 기간 사전</h1>
+    """국민템 사용 시기: 종류 목록 한 쪽 + 종류마다 한 쪽. 쪽 주소 목록을 돌려준다."""
+    M = MENU['gear']
+    paths, cats = [], ''
+    for c in GEAR['cats']:
+        info, items = GEAR['catinfo'][c], [g for g in GEAR['items'] if g['cat'] == c]
+        url = f'/gear/{info["slug"]}/'
+        ph = next(g['photo'] for g in items if g.get('photo'))   # 종류 대표 사진: 실린 제품 가운데 첫 제품
+        cats += f'<a class="mcard cat" href="{url}"><img class="cph" src="{ph["img2x"]}" onerror="this.onerror=null;this.src=\'{ph["img"]}\'" alt="{esc(c)} 대표 제품 {esc(ph["title"])}" width="492" height="492" loading="lazy"><h3>{esc(c)}</h3><p>{esc(info["when"])}</p><span class="tag">제품 {len(items)}개</span></a>'
+        cards = ''.join(f'<div class="g">{pic(g, c)}<span class="cat">{esc(g.get("play") or c)}</span><h3>{esc(g["name"])}</h3><span class="range">{esc(g["range"])}</span>{sell(g)}</div>' for g in items)
+        body = f'''<p class="crumb"><a href="/gear/">← 국민템 사용 시기</a></p>
+<h1 class="pt">{esc(c)}, 언제부터 언제까지 쓸까</h1>
 {AFF_NOTE}
-<p class="lead">사기 전에 "이걸 몇 달 쓰나"부터 봅니다. 제조사가 밝힌 몸무게·키·월령 기준을 그대로 옮겼습니다.</p>
-<div class="box"><div class="form"><div><label for="mo">아이 개월 수</label><input id="mo" inputmode="numeric" placeholder="예: 9"></div></div><p class="meta" id="momsg" style="margin:10px 0 0"></p></div>
+<div class="box warm prose"><b>{esc(info["when"])}</b><p style="margin:6px 0 0">{esc(info["how"])}</p></div>
+<h2>{esc(c)} 국민템 <small class="h2s">{len(items)}개</small></h2>
 <div class="cards">{cards}</div>
-<p class="meta">품목 {len(GEAR["items"])}개 · 매주 품목을 추가합니다. 후기는 쿠팡 구매자 후기에서 일부를 그대로 옮겼습니다. 고른 기준: 맘맘 국민템랭킹에 오른 제품이거나 품목 대표 제품 가운데 쿠팡에서 정품을 파는 것만 실었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진입니다. 가격은 쿠팡에서 확인해 주세요.</p>
+<p class="meta">후기는 쿠팡 구매자 후기에서 일부를 그대로 옮겼습니다. 쿠팡에서 정품을 팔고 월령·체중 기준을 상품 정보나 제조사·출판사 자료에서 확인할 수 있는 제품만 실었습니다. 사용 범위는 제조사 기준이며, 가격은 쿠팡에서 확인해 주세요.</p>
+{ad(1)}'''
+        paths.append(page(url, f'{c} 사용 시기와 국민템 - 언제부터 언제까지', f'{c}: {info["when"]}. {info["how"]}', body, 'gear'))
+    body = f'''<h1 class="pt">{esc(M["title"])}</h1>
+<p class="lead">종류를 누르면 언제 어떻게 쓰는지와 엄마·아빠들이 많이 쓰는 국민템을 볼 수 있습니다.</p>
+<div class="grid">{cats}</div>
 {ad(1)}
 <h2>대여할까, 사서 되팔까</h2>
 <div class="box calc"><div class="form"><div><label for="r-buy">구매가 (원)</label><input id="r-buy" inputmode="numeric" placeholder="예: 250000"></div>
@@ -157,24 +168,8 @@ def gear():
 <div><label for="r-rent">월 대여료 (원)</label><input id="r-rent" inputmode="numeric" placeholder="예: 30000"></div>
 <div><label for="r-mo">쓸 개월 수</label><input id="r-mo" inputmode="numeric" placeholder="예: 4"></div></div>
 <div class="res" id="r-res"></div>
-<p class="meta" style="margin-bottom:0">구매가·중고 시세·대여료는 직접 알아본 값을 넣어 주세요. 쌍둥이 버튼을 켜면 2개 기준으로 계산됩니다. 쓸 개월 수는 위 사전의 범위를 참고하세요.</p></div>
-{emb("d-gear", GEAR)}'''
-    return page('/gear/', '육아용품 사용 기간 사전 - 바운서·아기띠·카시트 언제까지', '바운서, 점퍼루, 아기띠, 하이체어, 카시트를 몇 개월부터 언제까지 쓰는지 제조사 기준으로 정리하고 대여와 구매를 비교합니다.', body, 'gear', '<script src="/assets/gear.js"></script>')
-
-
-def toys():
-    cards = ''
-    for i, t in enumerate(TOYS['items']):
-        cards += f'<div class="g" id="t-{i}">{pic(t, t["play"])}<span class="cat">{esc(t["play"])}</span><span class="now">지금 월령</span><h3>{esc(t["name"])}</h3><span class="range">권장 {esc(t["age"])}</span>{sell(t)}</div>'
-    body = f'''<h1 class="pt">월령별 장난감</h1>
-{AFF_NOTE}
-<p class="lead">아이 개월 수를 넣으면 제조사 권장 월령에 들어가는 장난감만 남깁니다.</p>
-<div class="box"><div class="form"><div><label for="mo">아이 개월 수</label><input id="mo" inputmode="numeric" placeholder="예: 9"></div></div><p class="meta" id="momsg" style="margin:10px 0 0"></p></div>
-<div class="cards">{cards}</div>
-<p class="meta">후기는 쿠팡 구매자 후기에서 일부를 그대로 옮겼습니다. 고른 기준: <a href="{TOYS["signal_url"]}" rel="nofollow noopener" target="_blank">{esc(TOYS["signal"])}</a>에 오른 이른바 국민템 가운데 쿠팡에서 정품을 팔고, 권장 월령을 상품 정보나 제조사·출판사 자료에서 확인할 수 있는 것만 실었습니다. 피셔프라이스 수달 인형과 아기체육관은 랭킹 밖이지만 쿠팡 판매와 월령이 확인돼 남겨 두었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진입니다.</p>
-<div class="box warm prose"><b>권장 월령은 "이때부터 안전하게 쓸 수 있다"는 제조사 기준입니다.</b> 아이가 흥미를 보이는 시기는 저마다 다르니, 범위 안에서 아이 반응을 보고 꺼내 주세요.</div>
-{ad(1)}{emb("d-toys", TOYS)}'''
-    return page('/toys/', '월령별 장난감 - 개월 수에 맞는 장난감 찾기', '아이 개월 수를 넣으면 제조사 권장 월령에 맞는 장난감만 보여줍니다. 권장 월령과 원문 링크를 함께 표시합니다.', body, 'toys', '<script src="/assets/toys.js"></script>')
+<p class="meta" style="margin-bottom:0">구매가·중고 시세·대여료는 직접 알아본 값을 넣어 주세요. 쌍둥이 버튼을 켜면 2개 기준으로 계산됩니다.</p></div>'''
+    return [page('/gear/', M['title'] + ' - 바운서·범보의자·카시트·모빌', '바운서, 범보의자, 점퍼루, 카시트, 아기체육관, 모빌, 장난감 국민템을 종류별로 언제부터 언제까지 쓰는지 봅니다.', body, 'gear', '<script src="/assets/gear.js"></script>')] + paths
 
 
 
@@ -201,13 +196,13 @@ def soon(m):
 
 def static_pages():
     e = cfg['email']
-    page('/about/', '소개', '육아노트 소개와 운영 원칙', f'''<h1 class="pt">소개</h1><div class="prose">
-<p>{esc(cfg["name"])}는 {esc(cfg["operator"])}가 직접 필요해서 만든 계산 도구 모음입니다. 본업은 회사의 경영기획·총무이고, 기저귀를 두 배로 사고 용품을 두 개씩 들이면서 "한 장에 얼마인지", "이걸 몇 달 쓰는지"를 매번 계산하다가 사이트로 옮겼습니다.</p>
+    page('/about/', '소개', f'{cfg["name"]} 소개와 운영 원칙', f'''<h1 class="pt">소개</h1><div class="prose">
+<p>{esc(cfg["name"])}은 {esc(cfg["operator"])}가 첫아이를 준비하는 초보 엄마·아빠를 위해 만든 육아 준비 안내서입니다. 본업은 회사의 경영기획·총무이고, 기저귀를 두 배로 사고 용품을 두 개씩 들이면서 "한 장에 얼마인지", "이걸 몇 달 쓰는지"를 매번 계산하다가 사이트로 옮겼습니다.</p>
 <h2>내용을 채우는 방법</h2><ul><li>가격은 판매처 상품 페이지, 사용 기준은 제조사 페이지에서 확인합니다.</li><li>SNS와 검색량은 무엇이 인기 있는지 찾는 데만 쓰고, 내용의 근거로는 쓰지 않습니다.</li><li>페이지마다 확인한 날짜와 원문 링크를 붙입니다. 확인하지 못한 수치는 싣지 않습니다.</li><li>가격은 주 1회, 지원금 같은 제도 정보는 월 1회 다시 확인합니다.</li></ul>
 <h2>틀린 내용을 발견하셨다면</h2><p><a href="mailto:{e}">{e}</a>로 알려 주세요. 확인 후 고치고 확인일을 바꿉니다.</p></div>''')
-    page('/contact/', '문의', '육아노트 문의', f'<h1 class="pt">문의</h1><div class="prose"><p>내용 오류, 추가했으면 하는 품목, 제휴 문의는 <a href="mailto:{e}">{e}</a>로 보내 주세요.</p></div>')
-    page('/privacy/', '개인정보처리방침', '육아노트 개인정보처리방침', f'''<h1 class="pt">개인정보처리방침</h1><div class="prose">
-<p>{esc(cfg["name"])}는 회원가입을 받지 않으며, 계산기에 넣은 숫자는 방문자의 브라우저 안에서만 계산되고 서버로 보내지 않습니다.</p>
+    page('/contact/', '문의', f'{cfg["name"]} 문의', f'<h1 class="pt">문의</h1><div class="prose"><p>내용 오류, 추가했으면 하는 품목, 제휴 문의는 <a href="mailto:{e}">{e}</a>로 보내 주세요.</p></div>')
+    page('/privacy/', '개인정보처리방침', f'{cfg["name"]} 개인정보처리방침', f'''<h1 class="pt">개인정보처리방침</h1><div class="prose">
+<p>{esc(cfg["name"])}은 회원가입을 받지 않으며, 계산기에 넣은 숫자는 방문자의 브라우저 안에서만 계산되고 서버로 보내지 않습니다.</p>
 <p>쌍둥이 전환 설정은 방문자 브라우저의 저장소(localStorage)에만 저장됩니다.</p>
 <p>광고나 방문 통계 도구를 붙이게 되면, 해당 도구가 쿠키를 사용할 수 있다는 내용과 거부 방법을 이 페이지에 먼저 적겠습니다.</p>
 <p>문의: <a href="mailto:{e}">{e}</a> · 시행일 {cfg["updated"]}</p></div>''')
@@ -217,7 +212,7 @@ def main():
     if os.path.exists(SITE):
         shutil.rmtree(SITE)
     shutil.copytree(os.path.join(ROOT, 'src/assets'), os.path.join(SITE, 'assets'))
-    paths = [home(), diaper(), gear(), toys(), subsidy()]
+    paths = [home(), diaper(), *gear(), subsidy()]
     for m in cfg['menus']:
         if not m['open']:
             soon(m)
@@ -225,13 +220,16 @@ def main():
     paths += ['/about/', '/contact/', '/privacy/']
     sm = ''.join(f'<url><loc>{D}{p}</loc><lastmod>{cfg["updated"]}</lastmod></url>' for p in paths)
     open(os.path.join(SITE, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
+    open(os.path.join(SITE, '_redirects'), 'w').write('/toys /gear/ 301\n/toys/ /gear/ 301\n')  # 예전 장난감 메뉴 주소
     open(os.path.join(SITE, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {D}/sitemap.xml\n')
     # 데이터 점검: 단가 계산이 맞는지, 링크가 비어 있지 않은지
-    for x in DIA['diapers'] + DIA['formula']:
+    for x in DIA['diapers']:
         assert x['danawa']['malls'] and all(pr > 0 for _, pr in x['danawa']['malls']), x['name']
         if x.get('coupang'):
             assert x['coupang']['link'].startswith('https://link.coupang.com/'), x['name']
-    print(f'built {len(paths)+3} pages · diapers {len(DIA["diapers"])} · formula {len(DIA["formula"])} · gear {len(GEAR["items"])} · toys {len(TOYS["items"])}')
+    assert all(x['stage'] in {st['n'] for st in DIA['stages']} for x in DIA['diapers'])
+    assert all(g['cat'] in GEAR['cats'] for g in GEAR['items']) and set(GEAR['catinfo']) == set(GEAR['cats'])
+    print(f'built {len(paths)} pages · diapers {len(DIA["diapers"])} · gear {len(GEAR["items"])}')
 
 
 if __name__ == '__main__':
