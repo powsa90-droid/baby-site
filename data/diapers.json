@@ -1,288 +1,390 @@
 {
- "checked": "2026-11-30",
- "stores": [
+ "checked": "2026-12-01",
+ "diapers": [
   {
-   "id": "coupang",
-   "name": "쿠팡",
-   "note": "검색 결과에 표시된 판매가(로켓배송 상품). 와우 쿠폰·카드 할인은 반영하지 않음"
+   "name": "하기스 네이처메이드 밴드형",
+   "sub": "3단계 · 중형",
+   "rank": 1,
+   "danawa": {
+    "pcode": "98772560",
+    "pack": "150매",
+    "count": 150,
+    "malls": [
+     [
+      "G마켓",
+      57800
+     ],
+     [
+      "옥션",
+      57800
+     ],
+     [
+      "11번가",
+      59430
+     ],
+     [
+      "롯데ON",
+      67220
+     ],
+     [
+      "롯데홈쇼핑",
+      88440
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "100매",
+    "count": 100,
+    "price": 37600,
+    "link": "https://link.coupang.com/a/i7GKU47rGu",
+    "photo": {
+     "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/72929072323289-4213d8fc-ed3e-40d5-8b5d-979dc2024b61.jpg",
+     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/72929072323289-4213d8fc-ed3e-40d5-8b5d-979dc2024b61.jpg"
+    }
+   }
   },
   {
-   "id": "naver",
-   "name": "네이버",
-   "note": ""
+   "name": "팸퍼스 액티브 베이비 밴드형",
+   "sub": "3단계 · 중형",
+   "rank": 2,
+   "danawa": {
+    "pcode": "21666692",
+    "pack": "180매",
+    "count": 180,
+    "malls": [
+     [
+      "옥션",
+      71900
+     ],
+     [
+      "G마켓",
+      71900
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "180매",
+    "count": 180,
+    "price": 68900,
+    "link": "https://link.coupang.com/a/i7GLxzHeTI",
+    "photo": {
+     "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/image_audit/prod/cf7e855c-c0af-4dbd-b41f-30f88536d644_fixing_v2_esrgan_tuned.png",
+     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/cf7e855c-c0af-4dbd-b41f-30f88536d644_fixing_v2_esrgan_tuned.png"
+    }
+   }
   },
   {
-   "id": "costco",
-   "name": "코스트코",
-   "note": "온라인몰 판매금액(배송비 포함), 회원제"
+   "name": "페넬로페 뉴 미라클 올데이 밴드형",
+   "sub": "3단계 · 중형",
+   "rank": 3,
+   "danawa": {
+    "pcode": "78617195",
+    "pack": "168매",
+    "count": 168,
+    "malls": [
+     [
+      "이마트몰",
+      58000
+     ],
+     [
+      "신세계몰",
+      58000
+     ],
+     [
+      "SSG.COM",
+      58000
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "126매",
+    "count": 126,
+    "price": 34420,
+    "link": "https://link.coupang.com/a/i7GQf62m96",
+    "photo": {
+     "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/464905770774099-e202045b-c1d2-41e1-b3bb-600217e16bfd.jpg",
+     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/464905770774099-e202045b-c1d2-41e1-b3bb-600217e16bfd.jpg"
+    }
+   }
+  },
+  {
+   "name": "킨도 오슬림 밴드형",
+   "sub": "3단계 · 중형",
+   "rank": 4,
+   "danawa": {
+    "pcode": "21228950",
+    "pack": "136매",
+    "count": 136,
+    "malls": [
+     [
+      "옥션",
+      59400
+     ],
+     [
+      "G마켓",
+      59400
+     ],
+     [
+      "11번가",
+      61160
+     ],
+     [
+      "GS SHOP",
+      67500
+     ],
+     [
+      "홈&쇼핑",
+      68000
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "136매",
+    "count": 136,
+    "price": 51750,
+    "link": "https://link.coupang.com/a/i7GMdfXtKu",
+    "photo": {
+     "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/358811366599824-8916f38f-ceb1-43f0-b26f-fcfbe335ad55.jpg",
+     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/358811366599824-8916f38f-ceb1-43f0-b26f-fcfbe335ad55.jpg"
+    }
+   }
+  },
+  {
+   "name": "모모래빗 에코씽씽 밴드형",
+   "sub": "중형(M)",
+   "rank": 5,
+   "danawa": {
+    "pcode": "21226340",
+    "pack": "128매",
+    "count": 128,
+    "malls": [
+     [
+      "G마켓",
+      50310
+     ],
+     [
+      "11번가",
+      51150
+     ],
+     [
+      "롯데ON",
+      51940
+     ],
+     [
+      "롯데홈쇼핑",
+      51990
+     ],
+     [
+      "옥션",
+      54200
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "128매",
+    "count": 128,
+    "price": 43930,
+    "link": "https://link.coupang.com/a/i7GMSEQpe8",
+    "photo": {
+     "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/1d6f/746f0fb2e8a1449d3337d9a4b00bb7bb4b2b819d31def236978ca1c65222.jpg",
+     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/1d6f/746f0fb2e8a1449d3337d9a4b00bb7bb4b2b819d31def236978ca1c65222.jpg"
+    }
+   }
+  },
+  {
+   "name": "마미포코 무표백 밴드형",
+   "sub": "3단계 · 중형",
+   "rank": 7,
+   "danawa": {
+    "pcode": "93447530",
+    "pack": "180매",
+    "count": 180,
+    "malls": [
+     [
+      "G마켓",
+      57400
+     ],
+     [
+      "옥션",
+      57400
+     ],
+     [
+      "SSG.COM",
+      60040
+     ],
+     [
+      "신세계몰",
+      63200
+     ],
+     [
+      "이마트몰",
+      63200
+     ]
+    ]
+   },
+   "coupang": {
+    "pack": "180매",
+    "count": 180,
+    "price": 52390,
+    "link": "https://link.coupang.com/a/i7GPAyM0Cy",
+    "photo": {
+     "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/06/18/14/4/9d474745-cfcf-4ca0-bb6d-cc28560691ac.jpg",
+     "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/18/14/4/9d474745-cfcf-4ca0-bb6d-cc28560691ac.jpg"
+    }
+   }
   }
  ],
- "models": [
+ "formula": [
   {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 밴드 1단계",
-   "type": "밴드",
-   "stage": 1,
-   "kg": [
-    3,
-    4.5
-   ],
-   "offers": {
-    "costco": {
-     "price": 59900,
-     "count": 204,
-     "pack": "68매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-1st-stage/p/690301",
-     "checked": "2026-11-29"
-    }
+   "name": "남양 아이엠마더",
+   "sub": "1단계 · 800g",
+   "rank": 1,
+   "danawa": {
+    "pcode": "21235715",
+    "pack": "800g×6캔",
+    "grams": 4800,
+    "malls": [
+     [
+      "롯데ON",
+      141690
+     ],
+     [
+      "11번가",
+      191140
+     ],
+     [
+      "G마켓",
+      199300
+     ],
+     [
+      "신세계라이브쇼핑",
+      200250
+     ],
+     [
+      "보리보리",
+      200500
+     ]
+    ]
    }
   },
   {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 밴드 2단계",
-   "type": "밴드",
-   "stage": 2,
-   "kg": [
-    4,
-    8
-   ],
-   "offers": {
-    "costco": {
-     "price": 59900,
-     "count": 174,
-     "pack": "58매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-2nd-Stage-58x3/p/690302",
-     "checked": "2026-11-29"
-    },
-    "coupang": {
-     "price": 58150,
-     "count": 174,
-     "pack": "174매(3팩)",
-     "url": "https://link.coupang.com/a/i5YejllAZg",
-     "checked": "2026-11-30",
-     "aff": true
-    }
+   "name": "매일 앱솔루트 명작 2FL",
+   "sub": "1단계 · 800g",
+   "rank": 2,
+   "danawa": {
+    "pcode": "21228914",
+    "pack": "800g×3캔",
+    "grams": 2400,
+    "malls": [
+     [
+      "옥션",
+      60750
+     ],
+     [
+      "G마켓",
+      60750
+     ],
+     [
+      "롯데ON",
+      64130
+     ],
+     [
+      "11번가",
+      66000
+     ],
+     [
+      "보리보리",
+      67160
+     ]
+    ]
    }
   },
   {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 밴드 3단계",
-   "type": "밴드",
-   "stage": 3,
-   "kg": [
-    6,
-    10
-   ],
-   "offers": {
-    "costco": {
-     "price": 59900,
-     "count": 144,
-     "pack": "48매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-3rd-Stage-48x3/p/690303",
-     "checked": "2026-11-29"
-    },
-    "coupang": {
-     "price": 59070,
-     "count": 144,
-     "pack": "144매",
-     "url": "https://link.coupang.com/a/i5YdqOWCWW",
-     "checked": "2026-11-30",
-     "aff": true
-    }
+   "name": "힙 콤비오틱 유기농",
+   "sub": "1단계 · 800g",
+   "rank": 3,
+   "danawa": {
+    "pcode": "21212738",
+    "pack": "800g×1캔",
+    "grams": 800,
+    "malls": [
+     [
+      "옥션",
+      44820
+     ],
+     [
+      "현대Hmall",
+      45320
+     ],
+     [
+      "11번가",
+      46820
+     ],
+     [
+      "롯데ON",
+      48560
+     ],
+     [
+      "G마켓",
+      48570
+     ]
+    ]
    }
   },
   {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 밴드 4단계",
-   "type": "밴드",
-   "stage": 4,
-   "kg": [
-    8,
-    13
-   ],
-   "offers": {
-    "costco": {
-     "price": 59900,
-     "count": 120,
-     "pack": "40매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-4th-Stage-40x3/p/690304",
-     "checked": "2026-11-29"
-    }
+   "name": "파스퇴르 위드맘 제왕",
+   "sub": "1단계 · 750g",
+   "rank": 4,
+   "danawa": {
+    "pcode": "21237764",
+    "pack": "750g×4캔",
+    "grams": 3000,
+    "malls": [
+     [
+      "11번가",
+      135230
+     ],
+     [
+      "옥션",
+      139590
+     ],
+     [
+      "G마켓",
+      139590
+     ]
+    ]
    }
   },
   {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 밴드 5단계",
-   "type": "밴드",
-   "stage": 5,
-   "kg": [
-    10,
-    16
-   ],
-   "offers": {
-    "costco": {
-     "price": 59900,
-     "count": 102,
-     "pack": "34매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Band-Type-5th-Stage-34x3/p/690305",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 팬티 3단계",
-   "type": "팬티",
-   "stage": 3,
-   "kg": [
-    6,
-    10
-   ],
-   "offers": {
-    "costco": {
-     "price": 64900,
-     "count": 128,
-     "pack": "64매×2",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-3rd-Stage/p/690503",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 팬티 4단계",
-   "type": "팬티",
-   "stage": 4,
-   "kg": null,
-   "offers": {
-    "costco": {
-     "price": 64900,
-     "count": 108,
-     "pack": "54매×2",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-4th-Stage/p/690504",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 팬티 5단계",
-   "type": "팬티",
-   "stage": 5,
-   "kg": null,
-   "offers": {
-    "costco": {
-     "price": 64900,
-     "count": 88,
-     "pack": "44매×2",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-5th-Stage/p/690505",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 밤부 팬티 6단계",
-   "type": "팬티",
-   "stage": 6,
-   "kg": null,
-   "offers": {
-    "costco": {
-     "price": 64900,
-     "count": 76,
-     "pack": "38매×2",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Bamboo-Panty-Type-6th-Stage/p/690506",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 팬티 4단계",
-   "type": "팬티",
-   "stage": 4,
-   "kg": [
-    8,
-    13
-   ],
-   "offers": {
-    "costco": {
-     "price": 49990,
-     "count": 80,
-     "pack": "80매",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Panty-Type-4th-Stage-80ct/p/699904",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 팬티 5단계",
-   "type": "팬티",
-   "stage": 5,
-   "kg": [
-    10,
-    16
-   ],
-   "offers": {
-    "costco": {
-     "price": 49990,
-     "count": 66,
-     "pack": "66매",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Panty-Type-5th-Stage-66ct/p/699905",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "하기스",
-   "name": "네이처메이드 팬티 6단계",
-   "type": "팬티",
-   "stage": 6,
-   "kg": [
-    12,
-    19
-   ],
-   "offers": {
-    "costco": {
-     "price": 49990,
-     "count": 54,
-     "pack": "54매",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Huggies-Naturemade-Panty-Type-6th-Stage-54ct/p/699906",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "마미포코",
-   "name": "슈퍼컴포트 팬티 대형",
-   "type": "팬티",
-   "stage": 4,
-   "kg": null,
-   "offers": {
-    "costco": {
-     "price": 39990,
-     "count": 132,
-     "pack": "44매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Mamypoko-Super-Comfort-Pants-S4-44P-x-3/p/691345",
-     "checked": "2026-11-29"
-    }
-   }
-  },
-  {
-   "brand": "마미포코",
-   "name": "슈퍼컴포트 팬티 특대형",
-   "type": "팬티",
-   "stage": 5,
-   "kg": null,
-   "offers": {
-    "costco": {
-     "price": 39990,
-     "count": 108,
-     "pack": "36매×3",
-     "url": "https://www.costco.co.kr/BabyKidsToysPets/Diapers/Diapers/Mamypoko-Super-Comfort-Pants-S5-36P-x-3/p/691346",
-     "checked": "2026-11-29"
-    }
+   "name": "일동후디스 산양분유 시그니처",
+   "sub": "1단계 · 800g",
+   "rank": 6,
+   "danawa": {
+    "pcode": "66510050",
+    "pack": "800g×1캔",
+    "grams": 800,
+    "malls": [
+     [
+      "이마트몰",
+      49410
+     ],
+     [
+      "롯데마트몰",
+      49410
+     ],
+     [
+      "SSG.COM",
+      49410
+     ],
+     [
+      "옥션",
+      50960
+     ],
+     [
+      "G마켓",
+      50970
+     ]
+    ]
    }
   }
  ]
