@@ -79,36 +79,53 @@ def home():
             cards += f'<a class="mcard" href="/{m["id"]}/"><div class="e">{m["emoji"]}</div><h3>{esc(m["name"])}</h3><p>{esc(m["desc"])}</p><span class="tag">{esc(m["cycle"])}</span></a>'
         else:
             cards += f'<a class="mcard soon" href="/{m["id"]}/"><div class="e">{m["emoji"]}</div><h3>{esc(m["name"])}</h3><p>{esc(m["desc"])}</p><span class="tag">준비 중</span></a>'
-    body = f'''<section class="hero"><h1>육아에 드는 <em>돈·물건·시간</em>,<br>계산해 보고 고르세요</h1>
-<p>기저귀 한 장 값부터 바운서를 언제까지 쓰는지까지. 판매처와 제조사 페이지에서 직접 확인한 숫자만 싣고, 확인한 날짜와 원문 링크를 함께 붙입니다.</p>
-<div class="chips"><span class="chip">👶👶 쌍둥이 전환 버튼</span><span class="chip">📌 확인일·출처 표시</span><span class="chip">🧮 설치 없이 바로 계산</span></div></section>
+    body = f'''<section class="hero"><h1>육아는 처음이라도,<br><em>준비는 똑똑하게</em></h1>
+<p>기저귀는 어디가 제일 싼지, 바운서는 언제까지 쓰는지, 우리 동네 출산지원금은 얼마인지. 초보 엄마·아빠가 가장 먼저 찾는 것들을 한곳에 모았습니다.</p>
+<div class="chips"><span class="chip">🧷 기저귀·분유 최저가</span><span class="chip">🧸 개월 수별 장난감</span><span class="chip">💰 우리 동네 지원금</span><span class="chip">👶👶 쌍둥이 모드</span></div></section>
 <div class="grid">{cards}</div>{ad(1)}'''
     return page('/', cfg['name'], cfg['tagline'] + '. 기저귀 단가, 육아용품 사용 기간, 월령별 장난감을 확인한 날짜와 출처와 함께 봅니다.', body)
 
 
-def diaper():
-    body = f'''<h1 class="pt">기저귀·분유 단가 비교</h1>
-{'<p class="aff">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>' if cfg["aff"] else ''}
-<p class="lead">묶음 값이 아니라 한 장 값으로, 같은 제품을 판매처별로 비교합니다.</p>
-<h2>기저귀 장당 가격표</h2>
-<div class="tw"><table id="dtable"><thead><tr><th>제품</th>{"".join(f'<th style="text-align:right">{esc(s["name"])}</th>' for s in DIA["stores"])}</tr></thead><tbody></tbody></table></div>
-<p class="meta">같은 제품·같은 단계를 판매처별 1장당 가격으로 비교합니다. 칸마다 아래 줄은 묶음 구성과 판매가이고, 누르면 판매처 페이지로 갑니다. 가장 싼 곳은 색으로 표시합니다. 최근 확인일 {DIA["checked"]} · 쿠팡은 검색 결과에 표시된 판매가이며 와우 쿠폰·카드 할인은 반영하지 않았습니다. 쿠팡 칸의 링크는 쿠팡 파트너스 링크이며 해당 제품의 쿠팡 검색 결과로 이동합니다. 코스트코는 온라인몰 판매금액(배송비 포함)이고 회원제입니다. "확인 전"은 아직 가격을 직접 확인하지 못한 칸입니다.</p>
-{ad(1)}
-<h2>내가 본 가격으로 계산하기</h2>
-<div class="box calc"><div class="form"><div><label for="c-price">묶음 가격 (원)</label><input id="c-price" inputmode="numeric" placeholder="59900"></div>
-<div><label for="c-count">총 매수</label><input id="c-count" inputmode="numeric" placeholder="144"></div>
-<div><label for="c-day">하루 사용량 (1명, 장)</label><input id="c-day" inputmode="numeric" value="8"></div></div>
-<div class="res" id="c-res"></div>
-<p class="meta" style="margin-bottom:0">하루 8장은 계산을 위한 예시값입니다. 우리 아이가 실제로 쓰는 장수로 바꿔 주세요. 팸퍼스는 신생아가 하루 최대 10장까지 쓸 수 있다고 안내합니다(<a href="https://www.pampers.com/en-us/baby/diapering/article/diaper-size-and-weight-chart" rel="nofollow noopener" target="_blank">Pampers</a>). 위쪽 쌍둥이 버튼을 켜면 2명분으로 계산됩니다.</p></div>
-<h2>분유 100g당 가격 계산</h2>
-<div class="box calc"><div class="form"><div><label for="f-price">가격 (원, 묶음 전체)</label><input id="f-price" inputmode="numeric" placeholder="예: 73900"></div>
-<div><label for="f-g">총 용량 (g)</label><input id="f-g" inputmode="numeric" placeholder="예: 2400"></div>
-<div><label for="f-days">이 양을 먹는 데 걸리는 날 (1명)</label><input id="f-days" inputmode="numeric" placeholder="예: 24"></div></div>
-<div class="res" id="f-res"></div>
-<p class="meta" style="margin-bottom:0">800g 3캔이면 용량에 2400을 넣습니다. 분유 가격표는 판매처 가격을 직접 확인한 뒤 다음 갱신 때 추가합니다. 지금은 내가 본 가격으로 계산만 할 수 있습니다.</p></div>
-{emb("d-diapers", DIA)}'''
-    return page('/diaper/', '기저귀 장당 가격 비교·분유 100g당 가격 계산', '같은 기저귀를 쿠팡·네이버·코스트코 장당 가격으로 비교합니다. 한 달 비용과 쌍둥이 기준 비용도 바로 계산합니다.', body, 'diaper', '<script src="/assets/diaper.js"></script>')
+def price_card(x, kind):
+    unit, base = ('1장', 'count') if kind == 'd' else ('100g', 'grams')
+    def per(price, qty):
+        return price / qty if kind == 'd' else price / qty * 100
+    d = x['danawa']
+    rows = [(m, d['pack'], pr, per(pr, d[base]), None) for m, pr in d['malls']]
+    cp = x.get('coupang')
+    if cp:
+        rows.append(('쿠팡', cp['pack'], cp['price'], per(cp['price'], cp['count']), cp['link']))
+    rows.sort(key=lambda r: r[3])
+    low = rows[0]
+    trs = ''
+    for k, r in enumerate(rows):
+        name = f'<a href="{r[4]}" target="_blank" rel="sponsored nofollow noopener" referrerpolicy="unsafe-url">{esc(r[0])} →</a>' if r[4] else esc(r[0])
+        trs += f'<tr class="{"best" if r[3] == low[3] else ""}"><td>{name}</td><td class="n">{r[2]:,}원<small>{esc(r[1])}</small></td><td class="n"><b>{round(r[3]):,}원</b></td></tr>'
+    if cp:
+        ph = cp['photo']
+        img = (f'<a class="photo" href="{cp["link"]}" target="_blank" rel="sponsored nofollow noopener" referrerpolicy="unsafe-url">'
+               f'<img class="pic" src="{ph["img2x"]}" onerror="this.onerror=null;this.src=\'{ph["img"]}\'" alt="{esc(x["name"])}" width="492" height="492" loading="lazy"><span class="ptag">쿠팡에서 보기</span></a>')
+    else:
+        img = f'<div class="can"><span>{esc(x["name"].split()[0])}</span><small>{esc(x["sub"])}</small></div>'
+    return (f'<div class="g pc">{img}<span class="cat">맘맘 국민템 {x["rank"]}위 브랜드</span><h3>{esc(x["name"])}</h3><p class="sub">{esc(x["sub"])}</p>'
+            f'<div class="low"><small>{unit}당 최저</small><b>{round(low[3]):,}원</b><span>{esc(low[0])}</span></div>'
+            f'<table class="ptab"><thead><tr><th>판매처</th><th class="n">판매가</th><th class="n">{unit}당</th></tr></thead><tbody>{trs}</tbody></table>'
+            f'<a class="more" href="https://prod.danawa.com/info/?pcode={d["pcode"]}" target="_blank" rel="nofollow noopener">다나와에서 판매처 전체 보기</a></div>')
 
+
+def diaper():
+    dc = ''.join(price_card(x, 'd') for x in DIA['diapers'])
+    fc = ''.join(price_card(x, 'f') for x in DIA['formula'])
+    body = f'''<h1 class="pt">기저귀·분유 최저가</h1>
+{AFF_NOTE}
+<p class="lead">같은 제품, 어디서 사야 제일 쌀까요? 묶음 값이 아니라 한 장·100g 값으로 판매처를 나란히 놓았습니다.</p>
+<h2>기저귀 <small class="h2s">밴드형 3단계(중형)</small></h2>
+<div class="cards">{dc}</div>
+{ad(1)}
+<h2>분유 <small class="h2s">1단계</small></h2>
+<div class="cards">{fc}</div>
+<p class="meta">가격 확인 {DIA["checked"]} · 쿠팡은 판매가, 나머지는 다나와에 올라온 판매처별 최저가입니다. 쿠폰·카드 할인과 일부 판매처의 배송비는 반영하지 않아 실제 결제 금액과 다를 수 있습니다. 묶음 구성이 판매처마다 달라 한 장·100g 값으로 비교합니다. 분유는 쿠팡 파트너스에서 상품이 검색되지 않아 구매 링크 없이 가격만 싣습니다. 브랜드 순위는 맘맘 국민템랭킹(2026년 12월) 기준입니다. 가격은 주 1회 갱신합니다.</p>'''
+    return page('/diaper/', '기저귀·분유 최저가 비교 - 하기스·팸퍼스·킨도·앱솔루트', '국민 기저귀와 분유를 쿠팡·G마켓·11번가 등 판매처별 가격과 한 장·100g 값으로 비교합니다.', body, 'diaper')
 
 def sell(x):
     out = f'<p class="best"><b>가장 큰 장점</b>{esc(x["best"])}</p>' if x.get('best') else ''
@@ -210,10 +227,11 @@ def main():
     open(os.path.join(SITE, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     open(os.path.join(SITE, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {D}/sitemap.xml\n')
     # 데이터 점검: 단가 계산이 맞는지, 링크가 비어 있지 않은지
-    for x in DIA['models']:
-        for o in x['offers'].values():
-            assert o['count'] > 0 and o['price'] > 0 and o['url'].startswith('https://'), x['name']
-    print(f'built {len(paths)+3} pages · diapers {len(DIA["models"])} · gear {len(GEAR["items"])} · toys {len(TOYS["items"])}')
+    for x in DIA['diapers'] + DIA['formula']:
+        assert x['danawa']['malls'] and all(pr > 0 for _, pr in x['danawa']['malls']), x['name']
+        if x.get('coupang'):
+            assert x['coupang']['link'].startswith('https://link.coupang.com/'), x['name']
+    print(f'built {len(paths)+3} pages · diapers {len(DIA["diapers"])} · formula {len(DIA["formula"])} · gear {len(GEAR["items"])} · toys {len(TOYS["items"])}')
 
 
 if __name__ == '__main__':
