@@ -27,6 +27,19 @@ ad = lambda n: f'<div class="ad-slot" data-slot="{n}">{cfg["AD"]}</div>'
 emb = lambda i, o: f'<script type="application/json" id="{i}">{json.dumps(o, ensure_ascii=False).replace("</", "<\\/")}</script>'
 
 
+AFF_NOTE = '<p class="aff">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>'
+
+
+def pic(x, alt):
+    """쿠팡 상품 사진이 있으면 사진+링크, 없으면 직접 그린 그림."""
+    p = x.get('photo')
+    if p:
+        return (f'<a class="photo" href="{p["link"]}" target="_blank" rel="sponsored nofollow noopener" referrerpolicy="unsafe-url">'
+                f'<img class="pic" src="{p["img2x"]}" onerror="this.onerror=null;this.src=\'{p["img"]}\'" alt="{esc(p["title"])}" width="492" height="492" loading="lazy">'
+                f'<span class="ptag">쿠팡에서 보기</span></a><p class="pcap">사진: 쿠팡 판매 상품 · {esc(p["title"])}</p>')
+    return f'<img class="pic ill" src="/assets/img/{x["img"]}.svg" alt="{esc(alt)} 그림" width="160" height="120" loading="lazy"><p class="pcap">그림: 품목 종류 일러스트 (쿠팡에서 같은 제품을 찾지 못함)</p>'
+
+
 def page(path, title, desc, body, active='', js='', noindex=False):
     nav = ''.join(f'<a href="/{m["id"]}/"{" class=on" if m["id"] == active else ""}>{esc(m["name"])}</a>' for m in cfg['menus'] if m['open'])
     sis = ''.join(f'<a href="{s["url"]}">{esc(s["name"])}</a>' for s in cfg['sister'])
@@ -106,12 +119,13 @@ def gear():
             bar = f'<div class="bar" title="0~48개월 눈금"><i style="left:{l:.1f}%;width:{w:.1f}%"></i><u style="display:none"></u></div>'
         lines = ''.join(f'<li>{esc(x)}</li>' for x in g['lines'])
         c = f'<p class="c">{esc(g["caution"])}</p>' if g['caution'] else ''
-        cards += f'<div class="g" id="g-{g["id"]}"><img class="pic" src="/assets/img/{g["img"]}.svg" alt="{esc(g["cat"])} 그림" width="160" height="120" loading="lazy"><span class="cat">{esc(g["cat"])}</span><span class="now">지금 사용 범위</span><h3>{esc(g["name"])}</h3><span class="range">{esc(g["range"])}</span><ul>{lines}</ul>{bar}{c}<p class="s">출처: {src_links(g["src"])}</p></div>'
+        cards += f'<div class="g" id="g-{g["id"]}">{pic(g, g["cat"])}<span class="cat">{esc(g["cat"])}</span><span class="now">지금 사용 범위</span><h3>{esc(g["name"])}</h3><span class="range">{esc(g["range"])}</span><ul>{lines}</ul>{bar}{c}<p class="s">출처: {src_links(g["src"])}</p></div>'
     body = f'''<h1 class="pt">육아용품 사용 기간 사전</h1>
+{AFF_NOTE}
 <p class="lead">사기 전에 "이걸 몇 달 쓰나"부터 봅니다. 제조사가 밝힌 몸무게·키·월령 기준을 그대로 옮겼습니다.</p>
 <div class="box"><div class="form"><div><label for="mo">아이 개월 수</label><input id="mo" inputmode="numeric" placeholder="예: 9"></div></div><p class="meta" id="momsg" style="margin:10px 0 0"></p></div>
 <div class="cards">{cards}</div>
-<p class="meta">확인일 {GEAR["checked"]} · 품목 {len(GEAR["items"])}개 · 매주 품목을 추가합니다. 막대는 0~48개월 눈금에서 제조사 기준 범위를 나타냅니다. 그림은 품목 종류를 나타내는 그림이며 실제 제품 사진이 아닙니다.</p>
+<p class="meta">확인일 {GEAR["checked"]} · 품목 {len(GEAR["items"])}개 · 매주 품목을 추가합니다. 막대는 0~48개월 눈금에서 제조사 기준 범위를 나타냅니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진이며, 쿠팡에서 찾지 못한 제품은 종류를 나타내는 그림으로 두었습니다. 가격은 쿠팡에서 확인해 주세요.</p>
 {ad(1)}
 <h2>대여할까, 사서 되팔까</h2>
 <div class="box calc"><div class="form"><div><label for="r-buy">구매가 (원)</label><input id="r-buy" inputmode="numeric" placeholder="예: 250000"></div>
@@ -127,12 +141,13 @@ def gear():
 def toys():
     cards = ''
     for i, t in enumerate(TOYS['items']):
-        cards += f'<div class="g" id="t-{i}"><img class="pic" src="/assets/img/{t["img"]}.svg" alt="{esc(t["play"])} 장난감 그림" width="160" height="120" loading="lazy"><span class="cat">{esc(t["play"])}</span><span class="now">지금 월령</span><h3>{esc(t["name"])}</h3><span class="range">제조사 권장 {esc(t["age"])}</span><p class="s">출처: <a href="{t["url"]}" rel="nofollow noopener" target="_blank">Mattel 공식 스토어</a></p></div>'
+        cards += f'<div class="g" id="t-{i}">{pic(t, t["play"])}<span class="cat">{esc(t["play"])}</span><span class="now">지금 월령</span><h3>{esc(t["name"])}</h3><span class="range">제조사 권장 {esc(t["age"])}</span><p class="s">출처: <a href="{t["url"]}" rel="nofollow noopener" target="_blank">Mattel 공식 스토어</a></p></div>'
     body = f'''<h1 class="pt">월령별 장난감</h1>
+{AFF_NOTE}
 <p class="lead">아이 개월 수를 넣으면 제조사 권장 월령에 들어가는 장난감만 남깁니다.</p>
 <div class="box"><div class="form"><div><label for="mo">아이 개월 수</label><input id="mo" inputmode="numeric" placeholder="예: 9"></div></div><p class="meta" id="momsg" style="margin:10px 0 0"></p></div>
 <div class="cards">{cards}</div>
-<p class="meta">확인일 {TOYS["checked"]} · 인기 기준: <a href="{TOYS["signal_url"]}" rel="nofollow noopener" target="_blank">{esc(TOYS["signal"])}</a>에 올라 있는 제품 가운데 권장 월령이 상품 페이지에 적힌 것만 실었습니다. 지금은 피셔프라이스 한 브랜드뿐이며, 매주 국내 검색량과 판매 순위를 반영해 브랜드와 품목을 넓힙니다. 제품 이름은 이해를 돕기 위해 우리말로 풀어 적었습니다. 그림은 장난감 종류를 나타내는 그림이며 실제 제품 사진이 아닙니다.</p>
+<p class="meta">확인일 {TOYS["checked"]} · 인기 기준: <a href="{TOYS["signal_url"]}" rel="nofollow noopener" target="_blank">{esc(TOYS["signal"])}</a>에 올라 있는 제품 가운데 권장 월령이 상품 페이지에 적힌 것만 실었습니다. 지금은 피셔프라이스 한 브랜드뿐이며, 매주 국내 검색량과 판매 순위를 반영해 브랜드와 품목을 넓힙니다. 제품 이름은 이해를 돕기 위해 우리말로 풀어 적었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진이며, 쿠팡에서 찾지 못한 제품은 종류를 나타내는 그림으로 두었습니다.</p>
 <div class="box warm prose"><b>권장 월령은 "이때부터 안전하게 쓸 수 있다"는 제조사 기준입니다.</b> 아이가 흥미를 보이는 시기는 저마다 다르니, 범위 안에서 아이 반응을 보고 꺼내 주세요.</div>
 {ad(1)}{emb("d-toys", TOYS)}'''
     return page('/toys/', '월령별 장난감 - 개월 수에 맞는 장난감 찾기', '아이 개월 수를 넣으면 제조사 권장 월령에 맞는 장난감만 보여줍니다. 권장 월령과 원문 링크를 함께 표시합니다.', body, 'toys', '<script src="/assets/toys.js"></script>')
@@ -149,7 +164,7 @@ def subsidy():
 <div class="rchips">{chips}</div></div>
 <div class="panel" id="panel"><div class="box"><p class="meta" style="margin:0">지도나 아래 이름 버튼에서 시·도를 눌러 주세요.</p></div></div></div>
 <p class="meta">{esc(SUB["boundary_note"])}</p>
-{ad(1)}{emb("d-sub", {k: SUB[k] for k in ("checked", "national", "links", "local")} | {"regions": [{k: r[k] for k in ("code", "name", "short", "subs")} for r in SUB["regions"]]})}'''
+{ad(1)}{emb("d-sub", {k: SUB.get(k) for k in ("checked", "national", "links", "local", "local_src", "province", "national_note", "future")} | {"regions": [{k: r[k] for k in ("code", "name", "short", "subs")} for r in SUB["regions"]]})}'''
     return page('/subsidy/', '지역별 출산·육아 지원금 - 지도에서 우리 동네 찾기', '대한민국 지도에서 사는 시·도와 시·군·구를 눌러 출산·육아 지원 내용을 확인합니다.', body, 'subsidy', '<script src="/assets/subsidy.js"></script>')
 
 
