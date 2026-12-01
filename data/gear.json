@@ -19,7 +19,13 @@
      "https://bb-prod-ko-kr.netlify.app/products/baby-bouncers/bouncer-balance-soft/light-pink-grey-cotton-jersey-light-grey"
     ]
    ],
-   "img": "bouncer"
+   "img": "bouncer",
+   "photo": {
+    "img": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/34ea/ffff10929b947135bc826048e46a768fb77b37893c6f8d9f01f637df2a82.jpg",
+    "img2x": "https://thumbnail4.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/34ea/ffff10929b947135bc826048e46a768fb77b37893c6f8d9f01f637df2a82.jpg",
+    "link": "https://link.coupang.com/a/i7qSbfREpo",
+    "title": "베이비뵨 밸런스 소프트 메쉬 바운서"
+   }
   },
   {
    "id": "jumperoo",
@@ -79,7 +85,13 @@
      "https://help.ergobaby.com/hc/en-us/articles/47788756996635-What-Is-the-weight-and-size-range-for-the-Omni-Deluxe-Carrier"
     ]
    ],
-   "img": "carrier"
+   "img": "carrier",
+   "photo": {
+    "img": "https://thumbnail8.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/06/25/11/5/41e73085-f208-46ea-a9eb-b5b7ce19c6b6.jpg",
+    "img2x": "https://thumbnail8.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/25/11/5/41e73085-f208-46ea-a9eb-b5b7ce19c6b6.jpg",
+    "link": "https://link.coupang.com/a/i7qTfl8aoS",
+    "title": "에르고베이비 옴니 디럭스 메쉬 아기띠"
+   }
   },
   {
    "id": "highchair",
@@ -104,7 +116,13 @@
      "https://www.stokke.com/KOR/ko-kr/category/%ED%95%98%EC%9D%B4%EC%B2%B4%EC%96%B4"
     ]
    ],
-   "img": "highchair"
+   "img": "highchair",
+   "photo": {
+    "img": "https://thumbnail2.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/7dff/bc1c2b43bffd0bca0fa4633a351d80e47ea659d1d9fecfd199583eddf03e.png",
+    "img2x": "https://thumbnail2.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/7dff/bc1c2b43bffd0bca0fa4633a351d80e47ea659d1d9fecfd199583eddf03e.png",
+    "link": "https://link.coupang.com/a/i7qUXnYRc4",
+    "title": "스토케 트립트랩 하이체어"
+   }
   },
   {
    "id": "infantseat",
@@ -144,7 +162,13 @@
      "https://nunababy.com/kr/todl-next-convertible-car-seat"
     ]
    ],
-   "img": "rotseat"
+   "img": "rotseat",
+   "photo": {
+    "img": "https://t3a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/33379905283817-01d6538b-23a2-4855-b7a6-22bb9ed55d96.png",
+    "img2x": "https://t3a.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/33379905283817-01d6538b-23a2-4855-b7a6-22bb9ed55d96.png",
+    "link": "https://link.coupang.com/a/i7qUMHs5Cv",
+    "title": "뉴나 토들넥스트 아이사이즈 회전형 카시트"
+   }
   },
   {
    "id": "gym",
@@ -163,7 +187,14 @@
      "https://shop.mattel.com/en-ca/products/fisher-price-deluxe-kick-play-piano-gym-fgg45-en-ca"
     ]
    ],
-   "img": "gym"
+   "img": "gym",
+   "photo": {
+    "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/f40b/3cfda7a0445208061cc0dfed3696511dfe641148245283277e57844973e6.jpg",
+    "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f40b/3cfda7a0445208061cc0dfed3696511dfe641148245283277e57844973e6.jpg",
+    "link": "https://link.coupang.com/a/i7qWr0en00",
+    "title": "피셔프라이스 디럭스 킥 앤 플레이 피아노 아기체육관"
+   }
   }
- ]
+ ],
+ "checked_photo": "2026-12-01"
 }

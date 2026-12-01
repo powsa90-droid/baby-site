@@ -10,7 +10,13 @@
    "to": null,
    "age": "0개월부터",
    "url": "https://shop.mattel.com/products/fisher-price-soothe-n-snuggle-otter-fxc66",
-   "img": "plush"
+   "img": "plush",
+   "photo": {
+    "img": "https://thumbnail7.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/6395/e6b9b0ac30ed7c5cc2a5caee1aa5d3759b64e23df9749951f332bfcea515.jpg",
+    "img2x": "https://thumbnail7.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6395/e6b9b0ac30ed7c5cc2a5caee1aa5d3759b64e23df9749951f332bfcea515.jpg",
+    "link": "https://link.coupang.com/a/i7qWCyB1C8",
+    "title": "피셔프라이스 잘자 해달 (일본 판매 모델 GHL41)"
+   }
   },
   {
    "name": "디럭스 피아노 아기체육관",
@@ -19,7 +25,13 @@
    "to": 36,
    "age": "0~36개월",
    "url": "https://shop.mattel.com/en-ca/products/fisher-price-deluxe-kick-play-piano-gym-fgg45-en-ca",
-   "img": "gym"
+   "img": "gym",
+   "photo": {
+    "img": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/f40b/3cfda7a0445208061cc0dfed3696511dfe641148245283277e57844973e6.jpg",
+    "img2x": "https://t1a.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f40b/3cfda7a0445208061cc0dfed3696511dfe641148245283277e57844973e6.jpg",
+    "link": "https://link.coupang.com/a/i7qWr0en00",
+    "title": "피셔프라이스 디럭스 킥 앤 플레이 피아노 아기체육관"
+   }
   },
   {
    "name": "놀이 열쇠 (Laugh & Learn Play & Go Keys)",
