@@ -110,6 +110,15 @@ def diaper():
     return page('/diaper/', '기저귀 장당 가격 비교·분유 100g당 가격 계산', '같은 기저귀를 쿠팡·네이버·코스트코 장당 가격으로 비교합니다. 한 달 비용과 쌍둥이 기준 비용도 바로 계산합니다.', body, 'diaper', '<script src="/assets/diaper.js"></script>')
 
 
+def sell(x):
+    out = f'<p class="best"><b>가장 큰 장점</b>{esc(x["best"])}</p>' if x.get('best') else ''
+    rs = x.get('reviews') or []
+    if rs:
+        link = x['photo']['link'] if x.get('photo') else '#'
+        out += '<div class="rv"><span class="rvh">구매자 후기</span>' + ''.join(f'<q>{esc(r)}</q>' for r in rs[:2]) + f'<a class="rvmore" href="{link}" target="_blank" rel="sponsored nofollow noopener" referrerpolicy="unsafe-url">후기 더 보기 →</a></div>'
+    return out
+
+
 def gear():
     cards = ''
     for g in GEAR['items']:
@@ -117,15 +126,13 @@ def gear():
         if g['from'] is not None:
             l, w = g['from'] / 48 * 100, (min(g['to'] if g['to'] is not None else 48, 48) - g['from']) / 48 * 100
             bar = f'<div class="bar" title="0~48개월 눈금"><i style="left:{l:.1f}%;width:{w:.1f}%"></i><u style="display:none"></u></div>'
-        lines = ''.join(f'<li>{esc(x)}</li>' for x in g['lines'])
-        c = f'<p class="c">{esc(g["caution"])}</p>' if g['caution'] else ''
-        cards += f'<div class="g" id="g-{g["id"]}">{pic(g, g["cat"])}<span class="cat">{esc(g["cat"])}</span><span class="now">지금 사용 범위</span><h3>{esc(g["name"])}</h3><span class="range">{esc(g["range"])}</span><ul>{lines}</ul>{bar}{c}<p class="s">출처: {src_links(g["src"])}</p></div>'
+        cards += f'<div class="g" id="g-{g["id"]}">{pic(g, g["cat"])}<span class="cat">{esc(g["cat"])}</span><span class="now">지금 사용 범위</span><h3>{esc(g["name"])}</h3><span class="range">{esc(g["range"])}</span>{sell(g)}</div>'
     body = f'''<h1 class="pt">육아용품 사용 기간 사전</h1>
 {AFF_NOTE}
 <p class="lead">사기 전에 "이걸 몇 달 쓰나"부터 봅니다. 제조사가 밝힌 몸무게·키·월령 기준을 그대로 옮겼습니다.</p>
 <div class="box"><div class="form"><div><label for="mo">아이 개월 수</label><input id="mo" inputmode="numeric" placeholder="예: 9"></div></div><p class="meta" id="momsg" style="margin:10px 0 0"></p></div>
 <div class="cards">{cards}</div>
-<p class="meta">확인일 {GEAR["checked"]} · 품목 {len(GEAR["items"])}개 · 매주 품목을 추가합니다. 막대는 0~48개월 눈금에서 제조사 기준 범위를 나타냅니다. 고른 기준: 맘맘 국민템랭킹에 오른 제품이거나 품목 대표 제품 가운데 쿠팡에서 정품을 파는 것만 실었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진입니다. 가격은 쿠팡에서 확인해 주세요.</p>
+<p class="meta">품목 {len(GEAR["items"])}개 · 매주 품목을 추가합니다. 후기는 쿠팡 구매자 후기에서 일부를 그대로 옮겼습니다. 고른 기준: 맘맘 국민템랭킹에 오른 제품이거나 품목 대표 제품 가운데 쿠팡에서 정품을 파는 것만 실었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진입니다. 가격은 쿠팡에서 확인해 주세요.</p>
 {ad(1)}
 <h2>대여할까, 사서 되팔까</h2>
 <div class="box calc"><div class="form"><div><label for="r-buy">구매가 (원)</label><input id="r-buy" inputmode="numeric" placeholder="예: 250000"></div>
@@ -141,13 +148,13 @@ def gear():
 def toys():
     cards = ''
     for i, t in enumerate(TOYS['items']):
-        cards += f'<div class="g" id="t-{i}">{pic(t, t["play"])}<span class="cat">{esc(t["play"])}</span><span class="now">지금 월령</span><h3>{esc(t["name"])}</h3><span class="range">제조사 권장 {esc(t["age"])}</span><p class="s">출처: <a href="{t["url"]}" rel="nofollow noopener" target="_blank">{esc(t.get("srcname","상품 정보"))}</a></p></div>'
+        cards += f'<div class="g" id="t-{i}">{pic(t, t["play"])}<span class="cat">{esc(t["play"])}</span><span class="now">지금 월령</span><h3>{esc(t["name"])}</h3><span class="range">권장 {esc(t["age"])}</span>{sell(t)}</div>'
     body = f'''<h1 class="pt">월령별 장난감</h1>
 {AFF_NOTE}
 <p class="lead">아이 개월 수를 넣으면 제조사 권장 월령에 들어가는 장난감만 남깁니다.</p>
 <div class="box"><div class="form"><div><label for="mo">아이 개월 수</label><input id="mo" inputmode="numeric" placeholder="예: 9"></div></div><p class="meta" id="momsg" style="margin:10px 0 0"></p></div>
 <div class="cards">{cards}</div>
-<p class="meta">확인일 {TOYS["checked"]} · 고른 기준: <a href="{TOYS["signal_url"]}" rel="nofollow noopener" target="_blank">{esc(TOYS["signal"])}</a>에 오른 이른바 국민템 가운데 쿠팡에서 정품을 팔고, 권장 월령을 상품 정보나 제조사·출판사 자료에서 확인할 수 있는 것만 실었습니다. 피셔프라이스 수달 인형과 아기체육관은 랭킹 밖이지만 쿠팡 판매와 월령이 확인돼 남겨 두었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진입니다.</p>
+<p class="meta">후기는 쿠팡 구매자 후기에서 일부를 그대로 옮겼습니다. 고른 기준: <a href="{TOYS["signal_url"]}" rel="nofollow noopener" target="_blank">{esc(TOYS["signal"])}</a>에 오른 이른바 국민템 가운데 쿠팡에서 정품을 팔고, 권장 월령을 상품 정보나 제조사·출판사 자료에서 확인할 수 있는 것만 실었습니다. 피셔프라이스 수달 인형과 아기체육관은 랭킹 밖이지만 쿠팡 판매와 월령이 확인돼 남겨 두었습니다. 사진은 쿠팡에서 판매 중인 같은 제품의 상품 사진입니다.</p>
 <div class="box warm prose"><b>권장 월령은 "이때부터 안전하게 쓸 수 있다"는 제조사 기준입니다.</b> 아이가 흥미를 보이는 시기는 저마다 다르니, 범위 안에서 아이 반응을 보고 꺼내 주세요.</div>
 {ad(1)}{emb("d-toys", TOYS)}'''
     return page('/toys/', '월령별 장난감 - 개월 수에 맞는 장난감 찾기', '아이 개월 수를 넣으면 제조사 권장 월령에 맞는 장난감만 보여줍니다. 권장 월령과 원문 링크를 함께 표시합니다.', body, 'toys', '<script src="/assets/toys.js"></script>')
