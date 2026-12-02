@@ -16,3 +16,6 @@ document.addEventListener('DOMContentLoaded',()=>{
   B.setKids(k>1?2:1);
   const b=B.$('#twin');if(b)b.addEventListener('click',()=>B.setKids(B.kids>1?1:2));
 });
+// 유튜브 영상: 누르면 화면 가운데에 플레이어를 띄운다. 바깥이나 닫기를 누르면 닫힌다
+document.addEventListener('click',e=>{const b=e.target.closest('.yt');if(!b)return;const m=document.createElement('div');m.className='ytm';m.innerHTML='<div><button type="button">닫기 ✕</button><iframe allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';const f=m.querySelector('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.title=b.title;m.addEventListener('click',ev=>{if(ev.target===m||ev.target.tagName==='BUTTON')m.remove()});document.body.appendChild(m)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=document.querySelector('.ytm');if(m)m.remove()}});
